@@ -17,6 +17,39 @@
     .path-step h3 { margin: 0 0 8px; color: var(--heading); font-size: 22px; }
     .path-step p { margin: 0; color: var(--muted); line-height: 1.55; }
     .path-note { margin: 0 0 24px; color: var(--muted); }
+    .framework-shell { margin: 32px 0 14px; padding: 24px; border: 1px solid var(--line); border-radius: 20px; background:
+      radial-gradient(circle at top left, rgba(29,111,114,.12), transparent 26%),
+      radial-gradient(circle at bottom right, rgba(159,79,47,.14), transparent 30%),
+      linear-gradient(180deg, #fffdf9 0%, #f3ede2 100%); }
+    .framework-shell > p { margin-top: 0; color: var(--muted); }
+    .framework-grid { display: grid; gap: 16px; }
+    .enemy-map { grid-template-columns: 1fr; }
+    .layer-card { position: relative; padding: 18px 18px 18px 24px; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.76); overflow: hidden; }
+    .layer-card::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 8px; background: linear-gradient(180deg, var(--accent-2), var(--accent)); }
+    .layer-card:nth-child(2) { margin-left: 34px; }
+    .layer-card:nth-child(3) { margin-left: 68px; }
+    .layer-index { margin: 0 0 8px; color: var(--accent-2); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .layer-card h3 { margin: 0 0 8px; font-size: 24px; }
+    .channel-flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+    .channel-step { position: relative; padding: 18px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(180deg, rgba(255,255,255,.92), rgba(245,239,227,.92)); min-height: 216px; }
+    .channel-step:not(:last-child)::after { content: "→"; position: absolute; right: -14px; top: 24px; color: var(--accent-2); font-size: 24px; font-weight: 900; }
+    .channel-badge { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: #fffdf8; font-weight: 900; }
+    .channel-step h3 { margin: 14px 0 4px; }
+    .channel-role { margin: 0 0 10px; color: var(--accent-2); font-weight: 800; }
+    .close-board { display: grid; grid-template-columns: 0.88fr 1.12fr; gap: 18px; margin-top: 18px; }
+    .tier-stack, .close-stack { display: grid; gap: 12px; }
+    .tier-card, .close-stack { padding: 0; }
+    .tier-card { padding: 16px; border-radius: 16px; border: 1px solid var(--line); background: rgba(255,255,255,.82); }
+    .tier-label { margin: 0 0 6px; font-size: 12px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
+    .tier-a .tier-label { color: #166d58; }
+    .tier-b .tier-label { color: #a66a1f; }
+    .tier-c .tier-label { color: #8c4f65; }
+    .tier-card h3 { margin: 0 0 8px; font-size: 22px; }
+    .close-stack { padding: 16px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.82); }
+    .close-step { display: grid; grid-template-columns: 46px 1fr; gap: 12px; align-items: start; padding: 10px 0; border-top: 1px solid rgba(216,209,195,.75); }
+    .close-step:first-child { border-top: 0; padding-top: 0; }
+    .close-step span { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: var(--accent-2); color: #fffdf8; font-weight: 900; }
+    .close-step p { margin: 4px 0 0; color: var(--muted); }
     .evidence-shell { margin: 30px 0 10px; padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(180deg, #fffdf9 0%, #f5efe5 100%); }
     .evidence-shell > p { margin-top: 0; color: var(--muted); }
     .evidence-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
@@ -30,7 +63,7 @@
     .insight-card { padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: #fffaf2; }
     .insight-card h3 { margin-top: 0; }
     .insight-tag { margin: 0 0 8px; color: var(--accent-2); font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
-    @media (max-width: 900px) { .path-flow { grid-template-columns: 1fr; } .path-step { min-height: auto; } .path-step:not(:last-child)::after { content: "↓"; top: auto; right: 18px; bottom: -22px; } .evidence-grid, .insight-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 900px) { .path-flow, .channel-flow, .close-board { grid-template-columns: 1fr; } .path-step { min-height: auto; } .path-step:not(:last-child)::after, .channel-step:not(:last-child)::after { content: "↓"; top: auto; right: 18px; bottom: -22px; } .evidence-grid, .insight-grid { grid-template-columns: 1fr; } .layer-card:nth-child(2), .layer-card:nth-child(3) { margin-left: 0; } }
     @media (max-width: 680px) { .home-button { position: sticky; top: 8px; margin: 8px 0 0 12px; } }
   </style>
 </head>
@@ -117,6 +150,28 @@
       </div>
       <p class="path-note">EE 在這場裡最常回到的不是產品配方，而是「你怎麼讓人先覺得自己應該站進來」。一旦共同敵人、身份想像和陪伴感都到位，成交就會開始像投票，而不是被推銷。</p>
 
+      <h2 id="敵人層次圖">敵人層次圖</h2>
+      <div class="framework-shell">
+        <p>EE 這場最值得畫出來的一個框架，是「敵人不是只有一層」。很多人只會停在外部壞人，但真正能推動成交的是一路推到身份焦慮。</p>
+        <div class="framework-grid enemy-map">
+          <article class="layer-card">
+              <p class="layer-index">Layer 1</p>
+              <h3>外部敵人</h3>
+              <p>前夫、老闆、主管、那些讓人受傷或被壓抑的人與結構。這一層最容易講，也最容易讓人立刻站隊。</p>
+            </article>
+<article class="layer-card">
+              <p class="layer-index">Layer 2</p>
+              <h3>內在卡點</h3>
+              <p>不是只有外面的人有問題，而是「我是不是已經被困住、被否定、動不起來了」。敵人開始從外部往自己身上滲透。</p>
+            </article>
+<article class="layer-card">
+              <p class="layer-index">Layer 3</p>
+              <h3>身份焦慮</h3>
+              <p>最後受眾真正想逃離的，往往不是某個人，而是「我是不是會一直活在這個身份裡」。這裡才是成交動能最大的地方。</p>
+            </article>
+        </div>
+      </div>
+
       <h2 id="Carol名片拆解">Carol 名片 / Bio 拆解</h2>
       <div class="evidence-shell">
         <p>這兩張不是單純素材補圖，而是 EE 開場用來做「案例顯微鏡」的核心證據。下面直接放你提供的原圖，並把錄音裡真正值得看的訊號整理在圖片下方。</p>
@@ -147,6 +202,79 @@
 <li><strong>如果你不想再單打獨鬥，DM我</strong> 這句 CTA 打的不是功能，而是孤軍奮戰者的身份焦慮。</li>
             </ul>
           </section>
+        </div>
+      </div>
+
+      <h2 id="內容分工漏斗">內容分工漏斗</h2>
+      <div class="framework-shell">
+        <p>這不是單一平台教學，而是一條很清楚的內容管線。貼文、限動、LINE 群、成交，每一層都有不同任務，混在一起做反而會失焦。</p>
+        <div class="channel-flow">
+          <article class="channel-step">
+              <span class="channel-badge">01</span>
+              <h3>IG 貼文</h3>
+              <p class="channel-role">調頻</p>
+              <p>先讓價值觀對上，讓對的人一看到就覺得「這個人在講我」。</p>
+            </article>
+<article class="channel-step">
+              <span class="channel-badge">02</span>
+              <h3>限動</h3>
+              <p class="channel-role">陪伴感</p>
+              <p>把公開內容的觀點變成熟悉感，讓人開始覺得她不是陌生帳號，而是有人味的人。</p>
+            </article>
+<article class="channel-step">
+              <span class="channel-badge">03</span>
+              <h3>LINE 群</h3>
+              <p class="channel-role">服從性測試</p>
+              <p>不是閒聊區，而是低門檻小買單、團購、從眾感與願不願意先行動的測試場。</p>
+            </article>
+<article class="channel-step">
+              <span class="channel-badge">04</span>
+              <h3>成交</h3>
+              <p class="channel-role">對未來投票</p>
+              <p>當前面三層都穩，成交就不像硬推，而像是對「我想成為誰」的表態。</p>
+            </article>
+        </div>
+      </div>
+
+      <h2 id="信任與成交">信任分級與假設成交流程</h2>
+      <div class="framework-shell">
+        <p>後段兩個框架其實是連在一起的：先分辨誰值得投入，再用場景把對方往未來拉。左邊是該花多少力氣，右邊是怎麼把成交變成順勢發生。</p>
+        <div class="close-board">
+          <div class="tier-stack">
+            <article class="tier-card tier-a">
+              <p class="tier-label">A 級</p>
+              <h3>先相信你的人</h3>
+              <p>還不知道細節就願意見、願意追問、願意先靠近。這種人值得投入最多時間。</p>
+            </article>
+<article class="tier-card tier-b">
+              <p class="tier-label">B 級</p>
+              <h3>有興趣但還在觀望</h3>
+              <p>會看、會問，但需要更多陪伴與場景感。適合繼續養熟，不急著逼單。</p>
+            </article>
+<article class="tier-card tier-c">
+              <p class="tier-label">C 級</p>
+              <h3>資訊型旁觀者</h3>
+              <p>只想知道內容，不想先走進關係。這種人不一定不能成交，但不該先吃掉你的精力。</p>
+            </article>
+          </div>
+          <div class="close-stack">
+            <article class="close-step">
+              <span>1</span>
+              <div><strong>先讓對方進場景</strong><p>不是先講產品，而是先讓對方走進你的空間、群體與未來位置。</p></div>
+            </article>
+<article class="close-step">
+              <span>2</span>
+              <div><strong>先被當成已經是自己人</strong><p>介紹給夥伴、櫃台、團隊，讓環境先替你塑造「你已經在裡面」的感受。</p></div>
+            </article>
+<article class="close-step">
+              <span>3</span>
+              <div><strong>讓不加入開始顯得尷尬</strong><p>當場景和群體都在默認他會加入時，選擇退出會變得比較不自然。</p></div>
+            </article>
+<article class="close-step">
+              <span>4</span>
+              <div><strong>成交變成順水推舟</strong><p>真正有力的成交不是高壓，而是讓對方覺得自己只是在順著已經開始的未來往前走。</p></div>
+            </article>
+          </div>
         </div>
       </div>
 
