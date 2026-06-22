@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1320" viewBox="0 0 1280 1320" role="img" aria-labelledby="title desc">
+  <title id="title">Carol Bio 重點重繪圖</title>
+  <desc id="desc">根據使用者提供的 Carol IG 自介截圖重繪，並以框線標出頭銜、成績數字、痛苦轉方法與最後的 DM CTA。</desc>
+  <rect width="1280" height="1320" fill="#f7f5f0"/>
+  <rect x="0" y="0" width="1280" height="1320" fill="#fffdf8"/>
+  <text x="146" y="96" font-size="72" font-weight="800" fill="#11161b" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">msfortune.carol</text>
+  <circle cx="166" cy="306" r="120" fill="#ddd6cd"/>
+  <circle cx="166" cy="282" r="54" fill="#f0e8de"/>
+  <path d="M62 390c30-68 178-68 208 0" fill="#b88f72"/>
+  <text x="352" y="260" font-size="44" font-weight="800" fill="#11161b" font-family="'Noto Sans TC', sans-serif">Msfortune｜商業導航教練｜個人品牌｜創業領航｜團隊裂變系統創造者</text>
+  <text x="52" y="566" font-size="72" font-weight="800" fill="#11161b" font-family="'Noto Sans TC', sans-serif">數位創作者</text>
+  <text x="52" y="638" font-size="58" fill="#11161b" font-family="'Noto Sans TC', sans-serif">線上孵化過千網紅，挑戰和突破是生命常態</text>
+  <text x="52" y="718" font-size="58" fill="#11161b" font-family="'Noto Sans TC', sans-serif">🦾｜單親媽媽用 4 個月逆襲七位數收入</text>
+  <text x="52" y="794" font-size="58" fill="#11161b" font-family="'Noto Sans TC', sans-serif">💰｜線上流量變現直迫 8 位數</text>
+  <text x="52" y="870" font-size="58" fill="#11161b" font-family="'Noto Sans TC', sans-serif">🧾｜把走過的泥濘</text>
+  <text x="52" y="946" font-size="58" fill="#11161b" font-family="'Noto Sans TC', sans-serif">變成你能複製的百人裂變系統</text>
+  <text x="52" y="1022" font-size="58" fill="#11161b" font-family="'Noto Sans TC', sans-serif">💡｜全網引流 x 精準成交 x 團隊擴張</text>
+  <text x="52" y="1104" font-size="58" fill="#11161b" font-family="'Noto Sans TC', sans-serif">如果你不想再單打獨鬥，成為真正的全能領袖</text>
+  <text x="52" y="1180" font-size="58" font-weight="800" fill="#11161b" font-family="'Noto Sans TC', sans-serif">DM我</text>
+
+  <rect x="338" y="214" width="868" height="78" rx="18" fill="none" stroke="#a14533" stroke-width="6"/>
+  <path d="M1208 252 L1194 376" stroke="#a14533" stroke-width="4" fill="none"/>
+  <rect x="956" y="376" width="248" height="96" rx="18" fill="#a14533"/>
+  <text x="1080" y="416" text-anchor="middle" font-size="24" font-weight="700" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">頭銜堆疊</text>
+  <text x="1080" y="446" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">把她定位成「可帶人穿越」</text>
+
+  <rect x="38" y="688" width="832" height="132" rx="18" fill="none" stroke="#e59e34" stroke-width="6"/>
+  <path d="M870 752 L1040 720" stroke="#e59e34" stroke-width="4" fill="none"/>
+  <rect x="978" y="676" width="236" height="100" rx="18" fill="#e59e34"/>
+  <text x="1096" y="716" text-anchor="middle" font-size="24" font-weight="700" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">數字槓桿</text>
+  <text x="1096" y="746" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">4 個月、七位數、8 位數</text>
+
+  <rect x="36" y="850" width="798" height="116" rx="18" fill="none" stroke="#1d6f72" stroke-width="6"/>
+  <path d="M836 910 L1018 930" stroke="#1d6f72" stroke-width="4" fill="none"/>
+  <rect x="918" y="898" width="296" height="118" rx="18" fill="#1d6f72"/>
+  <text x="1066" y="940" text-anchor="middle" font-size="24" font-weight="700" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">痛苦轉方法</text>
+  <text x="1066" y="970" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">她不是只說自己很強，</text>
+  <text x="1066" y="994" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">而是說你也能複製</text>
+
+  <rect x="36" y="1060" width="1150" height="154" rx="18" fill="none" stroke="#8e5ea2" stroke-width="6"/>
+  <path d="M1020 1216 L924 1282" stroke="#8e5ea2" stroke-width="4" fill="none"/>
+  <rect x="730" y="1228" width="438" height="70" rx="18" fill="#8e5ea2"/>
+  <text x="949" y="1273" text-anchor="middle" font-size="23" font-weight="700" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">最後一句把孤軍奮戰改寫成身份召喚</text>
+  <text x="54" y="1288" font-size="24" fill="#7f786f" font-family="'Noto Sans TC', sans-serif">依使用者提供截圖重繪，非原始 IG 畫面。</text>
+</svg>

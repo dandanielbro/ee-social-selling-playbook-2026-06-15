@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>從名片到成交：EE 拆解乾媽醫美的社群成交路徑完整逐字稿</title>
+  <meta name="description" content="EE 以乾媽 / Carol 的女力品牌案例，拆解共同敵人、身份升級、IG / 限動 / LINE 群分工，以及禮物約見與假設成交法。">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    .home-button { position: fixed; top: 14px; left: 14px; z-index: 10; display: inline-flex; align-items: center; min-height: 38px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); color: var(--ink); font-weight: 800; text-decoration: none; box-shadow: 0 8px 20px rgba(0,0,0,.08); }
+    .article { max-width: 980px; padding: 64px 0 72px; }
+    .article h1 { font-size: clamp(34px, 5vw, 62px); }
+    .article h2 { margin-top: 38px; color: var(--red); }
+    .article p, .article li { color: var(--ink); }
+    .note { padding: 16px 18px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft-gold); color: #614615; }
+    .transcript-toc { margin: 28px 0 34px; padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: #fffdf8; }
+    .transcript-toc h2 { margin-top: 0; }
+    .toc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .toc-grid a { display: block; padding: 10px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); text-decoration: none; background: var(--paper); font-weight: 800; }
+    .toc-grid a:hover, .toc-grid a.is-active { border-color: var(--red); color: var(--red); background: #fff4ed; }
+    .transcript-row { display: grid; grid-template-columns: 92px 110px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); scroll-margin-top: 76px; }
+    .transcript-row:target, .transcript-row.is-current { border-color: var(--red); outline: 2px solid rgba(171, 65, 43, .26); outline-offset: 4px; background: #fff8ef; }
+    .transcript-row time { color: var(--green); font-weight: 900; }
+    .speaker { color: var(--red); font-weight: 900; }
+    .transcript-row p { margin: 0; }
+    .reader-tools { position: fixed; right: 18px; bottom: 18px; z-index: 12; display: grid; gap: 8px; width: min(360px, calc(100vw - 36px)); }
+    .current-marker, .back-to-toc { border: 1px solid var(--line); border-radius: 8px; background: var(--paper); box-shadow: 0 10px 28px rgba(0,0,0,.12); }
+    .current-marker { padding: 10px 12px; color: var(--ink); font-size: 14px; line-height: 1.45; }
+    .current-marker strong { display: block; color: var(--red); font-size: 13px; }
+    .back-to-toc { display: inline-flex; justify-content: center; padding: 10px 12px; color: var(--ink); font-weight: 900; text-decoration: none; }
+    .back-to-toc:hover { color: var(--red); border-color: var(--red); }
+    @media (max-width: 720px) { .home-button { position: sticky; top: 8px; margin: 8px 0 0 12px; } .article { padding-top: 28px; } .toc-grid { grid-template-columns: 1fr; } .transcript-row { grid-template-columns: 1fr; gap: 4px; } .reader-tools { right: 10px; bottom: 10px; width: calc(100vw - 20px); } }
+  </style>
+</head>
+<body>
+  <a class="home-button" href="../">回整理版</a>
+  <main class="shell article" id="transcript-top">
+    <p class="kicker">2026-06-15 · EE 商業拆解 · 內部錄音</p>
+    <h1>從名片到成交：EE 拆解乾媽醫美的社群成交路徑完整逐字稿</h1>
+    <p class="lead">以本機 Whisper 轉錄結果整理，保留案例拆解、社群設計與成交示範的原始時間軸。</p>
+    <p class="note">完整逐字稿依本機 Whisper large-v3-turbo 轉錄結果整理，已移除開場閒聊與結尾音訊測試，並修正常見錯詞。未做 speaker diarization，本頁以 EE 為主要講者保守呈現，學員插話仍保留在正文。</p>
+    <nav class="transcript-toc" id="transcript-toc" aria-label="逐字稿目錄">
+      <h2>逐字稿目錄</h2>
+      <div class="toc-grid">
+        <a href="#t-000174">00:02:54｜先別急著賣：從一張名片拆受眾在腦補什麼</a>
+<a href="#t-001096">00:18:16｜共同敵人是創業第一步，不是產品規格</a>
+<a href="#t-001771">00:29:31｜敵人有層次：外部對象、內在卡點、再到身份焦慮</a>
+<a href="#t-002072">00:34:32｜真正賣的不是產品，而是身份升級的可能性</a>
+<a href="#t-003053">00:50:53｜IG 貼文是調頻器，限動負責把人陪到會行動</a>
+<a href="#t-003340">00:55:40｜LINE 群不是聊天區，而是低門檻買單與服從性測試</a>
+<a href="#t-003826">01:03:46｜社群做到夠穩時，成交其實是在投票給一種未來</a>
+<a href="#t-004258">01:10:58｜信任感不是演出來的，而是日常裡有人願意先做決定</a>
+<a href="#t-005212">01:26:52｜假設成交法：先讓對方站進場景裡，再讓選擇變得尷尬</a>
+<a href="#t-006453">01:47:33｜送禮約見與 A / B / C 信任分級：誰值得繼續投入時間</a>
+      </div>
+    </nav>
+    <h2 id="transcript-body">逐字稿</h2>
+    <section class="transcript-row" id="t-000174"><time>00:02:54</time><strong class="speaker">EE（主講）</strong><p>我問你們。你們看剛剛那個女生那個名片。你們有什麼感覺。我先反問一下。我一開始以為。就是。那個是你用AI傳承。蛤 我用AI。我一開始以為。你剛開始生成了一個小孩子。</p></section>
+<section class="transcript-row" id="t-000297"><time>00:04:57</time><strong class="speaker">EE（主講）</strong><p>其他人有什麼看法嗎。我覺得他很妙。他有一點寫協助數百位女性。</p></section>
+<section class="transcript-row" id="t-000310"><time>00:05:10</time><strong class="speaker">EE（主講）</strong><p>實現數位游牧什麼。為什麼只是女性。那你想一下為什麼。他這些女。就是朱達。朱達拉女生嗎。還有嗎。還有沒有其他的。這個精神到底。有什麼感覺。對啊你們對於。這個名片。加上Gamina的觀察。還有琴琴的觀察。你們絕對有什麼感覺。我覺得就是看。就是如果我今天帶入。帶入一個就是那種。也是單親媽媽的角色。我看了就會覺得。欸就是。會向往啦。</p></section>
+<section class="transcript-row" id="t-000350"><time>00:05:50</time><strong class="speaker">EE（主講）</strong><p>會向往像他那樣子。就是。因為就我知道很多單親媽媽。他們可能。就是。帶小孩就很崩潰了。然後又要跟。就是有的還要跟前夫在那裡打官司啊。然後或者前夫三不五時就來鬧啊。就來鬧啊。那。就是他。就是他的那個名片。會讓我。其實我覺得包含頭貼啦。就是。會讓我那種就是。他活得很自在。活得很自信。然後活得很。就是。不會。依附於任何人的那種感覺。</p></section>
+<section class="transcript-row" id="t-000395"><time>00:06:35</time><strong class="speaker">EE（主講）</strong><p>他跟你們說。那個。我的觀察。然後。你們再看一下第二張照片。那個。那個。他的IG 的。完整介紹。哦。我剛是看第一個。沒事沒事。也可以都可以啦。我只是說。我們現在可以看一下第二個。有沒有什麼想法。他還會主打一個陪伴感。如。你不想再單打獨鬥。所以你覺得這句話有中。</p></section>
+<section class="transcript-row" id="t-000431"><time>00:07:11</time><strong class="speaker">EE（主講）</strong><p>有的人可能就是。想要。有人可以帶著他住。我好像是一個很簡單的事情。不會太快。你們現在講這些東西非常重要。那個是我們以後的資產。哦。這有點像是。我們假設不管是要開。什麼的媒業啊。不管是媒假媒節。就是才兒還是說。吸壓。我想要。我想要。這個。那個。腳踏擺。鐵毛腳踏擺。但是。我不曉得現在到底是何發的。就是我意思是說。那個東西它其實不是主力。</p></section>
+<section class="transcript-row" id="t-000473"><time>00:07:53</time><strong class="speaker">EE（主講）</strong><p>我們的主力是。我今天要跟你們分享的東西。所以我先讓你們感受一下。你們在別人的這個。名片上。女力品牌上。你們看到什麼。觀察到什麼。感受到什麼這樣。然後。我稍微講一下。那我跟你們。我覺得。在看這些東西的時候。我們有一個。我們的腦袋有一個很大的不一樣。我不知道你們有沒有啦。但是我先預設。可能我比較。有這個傾向。但是我的傾向是。我會先去。去看他的。這個。例如以他的這個什麼。IG 的頁面來說好了。</p></section>
+<section class="transcript-row" id="t-000514"><time>00:08:34</time><strong class="speaker">EE（主講）</strong><p>我去看他為什麼要講這句話。他要傳達什麼概念。他想要影響誰。舉個例子。大家不是說。縣上孵化過千。千網紅。在看突破是生命常態嗎。我就會去想說。他為什麼要講這句話。他引用了案例。代表說。他真的幫助過上限個人。去增加他的信任度。那他具體上做了什麼呢。他寫得很模擬兩可。就是。他是一個帶有不同的網紅。能突破自己的生命也好。挑戰也好。他是這樣子。</p></section>
+<section class="transcript-row" id="t-000554"><time>00:09:14</time><strong class="speaker">EE（主講）</strong><p>前段呢。我發。意義叫做自我揭露。我是一位貪心媽媽。我曾經也是弱勢。但我只花了四個月。卻創造了這個七位數的收入。代表是。互相跟別人說。你如果是跟我一樣的身份的人。我也有辦法把你變成這個樣子。因為你看前面我輔導了上千位網紅嘛。所以這兩句話就口在一起了。然後呢。第三。那你說。</p></section>
+<section class="transcript-row" id="t-000595"><time>00:09:55</time><strong class="speaker">EE（主講）</strong><p>他有可能就是。有一點像是把別的機會放到對面。就是。我怎麼。這樣子的。起頭。人生開頭。我都可以做到欺慰。我這樣有沒有人。多高。可以增加。這個很有趣喔。這件事情很有趣喔。你看他的。你看他的遣子用字。跟他的。數據這些東西。他其實是把自己放到最高位的人喔。但他讓你感覺到他是地位最低的人耶。這個就是很厲害的一種。我覺得這個是個教科書。他這個IQ頁面。你們可以把它。為給AI。</p></section>
+<section class="transcript-row" id="t-000636"><time>00:10:36</time><strong class="speaker">EE（主講）</strong><p>因為這個就是個教科書。他裡面用了一大堆的心理技巧。那最後一句話就是。剛剛Mia有敢出的那一句話。如你不想當拿圖的老子。想成為真正的全能領袖。成為真正的。他沒有把想這個事情講出來。哦。真的耶。我有耶。但是你閱讀的時候。你會自己補這句這個字喔。這是故意的嗎。我不知道啦。但是就是如果是我的話我會故意啦。所以他這句話已經。核心就是如果你現在有問題有困擾。或者是你也是這樣一個擔心媽媽。</p></section>
+<section class="transcript-row" id="t-000671"><time>00:11:11</time><strong class="speaker">EE（主講）</strong><p>或是你怎麼樣。你覺得自己做不到什麼沒關係。反正你DM我我會給你個解法。你看前面已經有數千位網紅都做得到了。我是個擔心媽媽我都做得到了。那你憑什麼不可能。類似這種感覺的東西。你說生活上的敵人還是什麼。我不是這樣。我不是這樣。你覺得你怎麼樣。你覺得自己做不到什麼。你覺得自己做不到什麼。沒關係。反正你DM我我會給你個解法。</p></section>
+<section class="transcript-row" id="t-000712"><time>00:11:52</time><strong class="speaker">EE（主講）</strong><p>你看前面已經有數千位網紅都做得到了。我是個擔心媽媽我都做得到了。那你憑什麼不可能。這個Carol她的敵人是誰。她的敵人。她的敵人。呃。她的敵人。你說生活上敵人還是什麼。我不是這樣。我的詞就只有她的敵人而已。她的敵人。她敵人就是那些。</p></section>
+<section class="transcript-row" id="t-000752"><time>00:12:32</time><strong class="speaker">EE（主講）</strong><p>什麼。戳破她人設。戳破她人設的人。你說例如我們嗎。她人設是假的。然後我可能是她身邊一個很親近的人。發現她根本都不是一個什麼。漂亮的形象。我的工作人家都會有這個敵人。就是所有工作人。所以你覺得她的敵人是會錯過她個人形象。可能沒那麼完美的人。那對你覺得呢。呃。她敵人喔。就是。就是臭男人。</p></section>
+<section class="transcript-row" id="t-000795"><time>00:13:15</time><strong class="speaker">EE（主講）</strong><p>那Lina呢你覺得呢。</p></section>
+<section class="transcript-row" id="t-000800"><time>00:13:20</time><strong class="speaker">EE（主講）</strong><p>她的敵人。她的敵人。所以她很厲害。教一下。她如果有敵人。可能是怎麼樣。她的敵人。是怎麼樣。是怎麼樣。她的敵人。</p></section>
+<section class="transcript-row" id="t-000842"><time>00:14:02</time><strong class="speaker">EE（主講）</strong><p>是怎麼樣。她的敵人。她的敵人。我之前有看這個,謝謝跟介紹啊,建品就是美妝業的東西啊?。</p></section>
+<section class="transcript-row" id="t-000877"><time>00:14:37</time><strong class="speaker">EE（主講）</strong><p>那是不是也用這一個方位,就是突然要發改善?。OK,你,請問問你們這個問題的原因是因為這個是創業成功的關鍵?。</p></section>
+<section class="transcript-row" id="t-000905"><time>00:15:05</time><strong class="speaker">EE（主講）</strong><p>這也是我今天想要跟你們談的東西。這是我今天想要跟你們談的東西就是,你不管是創什麼樣的業,你一定要製造出一個地方。</p></section>
+<section class="transcript-row" id="t-000935"><time>00:15:35</time><strong class="speaker">EE（主講）</strong><p>所以剛剛以答案來說,對,加強敵,所以以剛剛的答案來說,吞吞的答案是比較符合現實情況我們需要的東西啊。如果我把這個敵人,我用比較完整的句子去講的話,他有點像是我們要創造一個值得被大家共同討厭的敵人。喔~他Carol這個,你看喔,他沒有講男人不好,對吧?。嗯,對。那他講了什麼?我六歲女兒,我是一個有六歲女兒的單親媽媽。</p></section>
+<section class="transcript-row" id="t-000976"><time>00:16:16</time><strong class="speaker">EE（主講）</strong><p>嗯,招呼女性。我協助了百位女性。招呼女性。他這兩句話就足以,就是他在,在斥責男性嘛,但他沒有寫出來而已啊。嗯,但他會讓你不禁去想他是不是在罵男生,但他沒有罵。他讓我們製造腦補。對,所以每個人帶入的情況不太一樣喔,你看。例如你是被家暴的。你看他這個東西,覺得說,哇操,他自己帶單親。他可能是被家暴,離婚。所以,他現在自己做事業。</p></section>
+<section class="transcript-row" id="t-001014"><time>00:16:54</time><strong class="speaker">EE（主講）</strong><p>如果你是因為男生劈腿,你就會自己去想說。他會想說劈腿外遇。對,他讓你們帶入了自己。你就自己在他的這個名片下,生出了一個你假想的敵人了。哦,嘿嘿。他就像濕了魔法一樣,讓你自己感覺到。我,我跟這個Carol,我沒有共同的敵人。教科書啊。好難喔。好難喔。而且現在在看他的IG,他的版面都有設備。看顏色。</p></section>
+<section class="transcript-row" id="t-001056"><time>00:17:36</time><strong class="speaker">EE（主講）</strong><p>天幅,天幅也是對。所以,我今天想要跟你們分享的就是。第一個事情,你創業的時候。不是想說我產品要多好,服務要多周到。你要先想的是。有沒有一個值得被大家共同討厭的敵人。你要把它設計出來。那你又不是去抨擊那個人。懂我的意思嗎。就是像他沒有罵前夫嗎。他沒有罵前夫,他只是設計說。他是一個六歲。</p></section>
+<section class="transcript-row" id="t-001096"><time>00:18:16</time><strong class="speaker">EE（主講）</strong><p>帶六歲娃娃的一個成功女性而已。他用這個事情讓你自己去引射。你們的敵人是這個前夫。或者是有些人沒結婚的呢。總會被劈腿過,總會被分手過吧。總會有真心患絕情的經驗過吧。不管是求求的時候。追交往的時候。或者是吵架的時候。就會放大一件事情。男人就是六色。我要像這個Carol一樣。放大我們女性。我們女性就是要當志強。我想要跟這個人一樣。我很嚮往。然後就被鐵粉了。</p></section>
+<section class="transcript-row" id="t-001135"><time>00:18:55</time><strong class="speaker">EE（主講）</strong><p>這個是第一個。我覺得可以跟你們分享的東西。就是各行各業。你要因為斯凱沒有共同。值得被共同討厭的敵人。這個我之前都做過啦。我之前不是有做那個社群嗎。你看我的天生是什麼。我敵人不就是老闆嗎。我敵人不就是老闆嗎。可是。我有一個疑問喔。這個是只有用在可能。我想一下。我組織一下。</p></section>
+<section class="transcript-row" id="t-001176"><time>00:19:36</time><strong class="speaker">EE（主講）</strong><p>因為我剛剛第一個想到的是。只有用在組織上面嗎。可是。行銷上好像。因為你那個沒有用組織。你只有做行銷。因為我就做行銷。我現在講的這一個共同的敵人。這件事情。它是行銷的第一步。讓你的客戶找到加入你的意義。就政府有在使用嗎。任何都使用。任何都使用。我舉個例子。假如現在我跟你們說。欸幹。我們這禮拜要上凱道啦。他的那個政府子又在搞。他用一個法案就是。要幹我們的基本時薪。</p></section>
+<section class="transcript-row" id="t-001218"><time>00:20:18</time><strong class="speaker">EE（主講）</strong><p>從200變100。我們從200變100。非常專業的人。男生女生。是不是都會一起上凱道。</p></section>
+<section class="transcript-row" id="t-001235"><time>00:20:35</time><strong class="speaker">EE（主講）</strong><p>然後捍衛自己的權力這件事情。完了之後。他的下一步並不會是政府。所以。我用這個舉例的意思就是說。我們因為。討厭政府這個敵人。所以我們一起上了凱刀。但是我們到了凱刀。抗議完結束之後。就等於是加入社群之後。他的下一步。不會是在對抗敵人這件事情上面。而是讓你的身份信心升級這件事情。你的一群時候開始組織。然後。擔任什麼什麼賣付。擔任什麼什麼賣付。不一定是。實質上的東西。</p></section>
+<section class="transcript-row" id="t-001275"><time>00:21:15</time><strong class="speaker">EE（主講）</strong><p>它可能是精神上的東西。精神上的東西有點像是。因為我加入了Carol 的這個。是賴社群好了。我有一群姐妹在這個地方支持著我。關心人。他可能會有點關心人。他就會有一種身份升級的感覺。那舉個例子。我們不是在UBO裡嗎。我們一起參加每天。一三五早上的這一個直播。那有一些人可能因為這樣進了幹部群。你們發現你的身份被升級了。嗯哼。</p></section>
+<section class="transcript-row" id="t-001317"><time>00:21:57</time><strong class="speaker">EE（主講）</strong><p>確實。那你身份被升級了。你說意義上有帶來收入增加嗎。不一定。但是你的精神層面應該會更富足。你會覺得第一。我是有被重視的人。我是有價值的人。所以我在幹部群。這件事情會強化你。更想要去參加UBO的活動。跟參加直播。所以我如果是Carol 的話。我跟你們製造的共同敵人是男性。前夫這種。或者是甚至是差文主義。</p></section>
+<section class="transcript-row" id="t-001359"><time>00:22:39</time><strong class="speaker">EE（主講）</strong><p>但是我不用罵他們的方式。我用的是我們女性當自強的方式。我們有一群女性到那邊成功。我們有各種不同的故事。但我們都成功了。的這一種。吸引你加入我的這個。不管是我的私語。還是我的這個知識之效。所以簡單來說。簡單。我剛才講的那些東西有一個重點。這蠻重要的。就是人不會因為。喜歡你這個人而聚集。但他會因為。你沒有共同討厭的人而聚集。</p></section>
+<section class="transcript-row" id="t-001400"><time>00:23:20</time><strong class="speaker">EE（主講）</strong><p>是誰。很多商業的人有一個最大的誤趣。就是覺得自己的產品要夠好。用料。例如以餐飲業來說。我做的餐餅。就是用料很高檔。很先進。用什麼工法。99套程序。這種。幹嗎沒有人要屌你。但是如果。你用的說法是說。以化妝品來說。例如以化妝品來說。例如。有些人用了A酸。然後不是會出現。就是皮膚太乾。</p></section>
+<section class="transcript-row" id="t-001441"><time>00:24:01</time><strong class="speaker">EE（主講）</strong><p>或膽養紅腫的這個狀況嗎。出現啊。有人他們的。綁品就是A醇啊。我們沒有A酸那麼刺激。對皮膚的刺激性沒有這麼大。我們讓你慢慢的換膚。他的共同第一人就是A酸啊。他根本沒有跟你講。他技術細節啊。他只是說。簡單的帶過這個A醇。28天換膚。持續用了一週兩週的效果是怎樣。不像A酸這樣子。第一週就紅腫。第二週。臉乾涉。第三週怎麼樣。</p></section>
+<section class="transcript-row" id="t-001480"><time>00:24:40</time><strong class="speaker">EE（主講）</strong><p>其實你看這些人因為討厭。我討厭A酸對我帶來的這個副作用。所以我買了你們家的A醇嘛。因為我期待的就是。我買了你的產品。或加入你的這個會員之後。我可以解決我原本的。不管是精神上還是物理上的這個問題。你聽我的例子就是精神上的。我可以承認我也是你們家的牛巾。你物理上來說。就像剛剛的這個A醇。解決了A酸的這個紅腫發揚。</p></section>
+<section class="transcript-row" id="t-001521"><time>00:25:21</time><strong class="speaker">EE（主講）</strong><p>但是有的問題。所以又回去。你說。要跟我是每一夜的痛點。每一夜的痛點就是。你會見老闆抽成多。你不能當你自己人。而且你不能當你自己人。有客人老闆就會請你過來加班。反正你為了想要多賺一點錢。很多人的問題是這樣嗎。有分兩種。一種是他去別人工作室被抽成抽太多。第二種是他自己開工作室要找客人。他不會。所以我們那個柴爾的我的設計不就是。他來這邊學生之後我給他工作室。</p></section>
+<section class="transcript-row" id="t-001563"><time>00:26:03</time><strong class="speaker">EE（主講）</strong><p>他不用自己找客人。然後我給他的抽成很高。就是我們這邊抽的很少。也解決他前面的痛點。他原本白工作室可能被抽是五五抽。六四抽。我們給他八成我們只拿兩成。就是解決他討厭的那兩個東西。那個柴爾的東西我們現在討論之後。</p></section>
+<section class="transcript-row" id="t-001604"><time>00:26:44</time><strong class="speaker">EE（主講）</strong><p>在專題討論。那個那個沒關係。那個後續再討論。重點是我覺得這個概念你們腦袋。如果有的話。我們以後在那個公眾或合作上。你們會更更知道我在想什麼。如果以簡單回覆你那個柴爾的東西。我覺得主要要表達的是。我們的假想敵人可能是長期壓抑的女性。什麼叫長期壓抑就是。他可能是離過婚的被家暴的被劈腿的。</p></section>
+<section class="transcript-row" id="t-001646"><time>00:27:26</time><strong class="speaker">EE（主講）</strong><p>或者是他收入不穩定。或者是不固定或者是不夠的。又或者是他覺得現在的男子很靠北。其實我不會定義某一個方向。就是我的主打就是解放這些壓抑的女性。那你壓抑什麼事情不重要。因為我你們來了之後。都會在那邊找到你想喜歡的故事啊。例如我們這一場的那個柴爾的女講師。他在講他離婚的故事。下一場在講他創業失敗故事。下一場在講他做指教被騙的故事。下一場在講他做指教被騙的故事。我們有各種故事的人。</p></section>
+<section class="transcript-row" id="t-001687"><time>00:28:07</time><strong class="speaker">EE（主講）</strong><p>讓這些人找到自己中的那個版本。那後面的核心就是要解決他。內心的那個被壓抑的那個身份。讓他做身份升級。所以像我之前的那個專案啊。我做NFT的專案。又或者是我們的財有專案。這些其實他都是賣同的東西。都是賣身份。他既不是賣機會也不是賣產品。他主要的就是賣身份。如果你也有理解到這些。賣身份這件事情的話。賺錢這些事情應該不是太困難的事情。好 那我現在跟你們分享的是。</p></section>
+<section class="transcript-row" id="t-001729"><time>00:28:49</time><strong class="speaker">EE（主講）</strong><p>第二階段的事情就是。好 我們現在知道了吧。我們要製造出一個假想敵人啊。這其實假想敵人它是有層次的喔。最低的層次的假想敵人是真實存在的人。例如我剛才講的政府。老闆 男人 主管。這個是真實存在。這是最低的。我說最低是說他是最容易被發現的。不是說他最低階的意思。最容易被發現的這一個。第一層的假想敵人。他有一個好處是因為他。他因為他最容易被發現嘛。</p></section>
+<section class="transcript-row" id="t-001771"><time>00:29:31</time><strong class="speaker">EE（主講）</strong><p>所以最容易讓你被想像。你會想像這個人的存在。所以他很容易複製。他超級容易複製的。然後再來我們再把層次拉高一點的。敵人可能是被控制的人。被打壓的人。被忽視的人。被否定的人。所以像那個身心靈課程。狀態學。他們主要賣的就是這一層的人。可是這一層的人。他們不是也會有假想敵人。有什麼。假想敵人。比如說我都在彈腹。</p></section>
+<section class="transcript-row" id="t-001811"><time>00:30:11</time><strong class="speaker">EE（主講）</strong><p>或者是我男女關心。但他讓你昇華了一件事情。他把你的焦慮升級了喔。我原本。假設我在第一層。我的我的。已經是我自己。已經向外看了。不是向外看說。只有前夫這樣子打我。他向內看是說。為什麼我的前夫會打我。為什麼我的關係不和睦。可能是我有問題。我想要尋求真理跟答案。那這些人通常比較有錢。所以身心靈他的假想敵。為什麼鎖定這一層的原因在這裡。</p></section>
+<section class="transcript-row" id="t-001849"><time>00:30:49</time><strong class="speaker">EE（主講）</strong><p>因為第一層的人通常比較沒有錢。你會看到老闆。老闆。主管的這種的人。他是一般的上班族。他比較沒有錢。會開始往內探索。都是比較有錢一點的人。真的嗎。我覺得是啊。因為他們比較捨得的話。因為他們覺得改變自己。就要花在自己身上。是值得的。也有可能。我覺得跟可能。做過工作或者是需求。這件事可能有關係啦。但是。以長毛來說。很多老闆。主管都會去上。這個。向內探索的課程。</p></section>
+<section class="transcript-row" id="t-001891"><time>00:31:31</time><strong class="speaker">EE（主講）</strong><p>這是第二層。所以第二層的敵人。就是這個。對內的。對自己的。所以這個。如果用在輔導上也可以啊。這是什麼意思。舉個例子啊。例如我現在要輔導你。然後你是我的夥伴。我的下線之類的。我就會說。晴晴你有沒有想過。為什麼。你說你很想要。叫妄想動起來。他為什麼動不起來。你誰等等。因為你太習慣一個人看了。你忘了嗎。你加入的是什麼。是一個組織一個team。</p></section>
+<section class="transcript-row" id="t-001933"><time>00:32:13</time><strong class="speaker">EE（主講）</strong><p>對不對。結果你卻在自己在那邊思考。為什麼妄想動不起來。你有沒有找過我討論。找過Edan討論。找過其他人討論。沒有嘛。就代表說。你的身體已經進入了這個組織裡面。但是你的腦袋。還沒有進入這個分工合作的啊。不要這麼累。晴晴你。你不是一個人單打獨鬥。你在我們這裡。我們是一群人。我真的是壓力很大。大到爆表的幾個熱淚。對啊。所以我現在只是用第二層的這個。範內探索的這個身份在賣給你嘛。</p></section>
+<section class="transcript-row" id="t-001973"><time>00:32:53</time><strong class="speaker">EE（主講）</strong><p>那因為這一次我輔導你講這些東西。你對我的那個信任度跟那個。對水感就會遲到了嘛。就是因為用了這個東西。所以這個東西不是只有在賣產品做新校的時候可以用。你們平常在跟你們的夥伴。或者是你想要跟一個人。讓他變成你的客戶的話。其實也是可以用的。例如現在有一個。你們假想一下。你們現在有一個朋友。你想要找他入會。但是關係還不到。大家最近有一些這種相關的事情在跟你確認。例如他的老公。他的男朋友怎麼樣。他工作上怎麼樣。</p></section>
+<section class="transcript-row" id="t-002011"><time>00:33:31</time><strong class="speaker">EE（主講）</strong><p>他主管怎麼樣。你就可以用類似的這種。這種角度去跟他。開導也好。陪伴他也好。讓他去增加他對你這個信任度。</p></section>
+<section class="transcript-row" id="t-002030"><time>00:33:50</time><strong class="speaker">EE（主講）</strong><p>我來講第三層。第三層的敵人。叫做身份。我覺得這一層。比較有趣的事情。它是能讓這個追隨者或是粉絲。能增加最大的這個行動力。或者是FOMO。就是你們常講的。FOMO一個最大的來源。身份。你幹嘛。我有沒有抨擊過你們的上班族。沒有。沒有。我們沒有人抨擊過你們是上班族。就是卻會讓你們。</p></section>
+<section class="transcript-row" id="t-002072"><time>00:34:32</time><strong class="speaker">EE（主講）</strong><p>你們自己可能會有一個想去的地方。叫做。我不想要當一輩子上班族。我也想嘗試看看當股東。當老闆。當投資人。所以這個東西是比較高階的。就是要在你們的心中去種下這個敵人。身份的敵人。他怎麼做。怎麼做就是。那不管是透過IG還是。你的個人領域啊這些東西都可以做啊。我待會最後跟你們說這些東西怎麼做。</p></section>
+<section class="transcript-row" id="t-002115"><time>00:35:15</time><strong class="speaker">EE（主講）</strong><p>你們現在先有這個概念就好。第三層的這個。敵人就是。讓你們發現。你不想要待在你現在討厭的這一個身份別上面。例如Carol 的那個IG。就讓你。讓有故事的女性會發生什麼。我就是婚姻失敗的人。但沒關係。我要跳桌出去。儘管我婚姻失敗。我至少可以成為。生意上成功的女強人吧。所以你就入會啊。所以你就入會啊。</p></section>
+<section class="transcript-row" id="t-002150"><time>00:35:50</time><strong class="speaker">EE（主講）</strong><p>這個就是。他讓你自己去發現你的。那個不敢往前走的那個自己。</p></section>
+<section class="transcript-row" id="t-002160"><time>00:36:00</time><strong class="speaker">EE（主講）</strong><p>你猶豫了。你抽出不錢。就代表說。你還是在接納你下這個身份嘛。那這個東西。他會有一個很。形成一種焦慮感。就是。你看你身邊的朋友。每個都入會了。啊就你沒入會。好好好。這時候把那個什麼。打群架。講一講你就入會啊。</p></section>
+<section class="transcript-row" id="t-002184"><time>00:36:24</time><strong class="speaker">EE（主講）</strong><p>講什麼。人家說。身邊朋友都入會。就你沒入會。你就打群架。講一講就入會。這什麼意思。我舉個例子。現在我們。例如我們現在有。這邊有四個人。對不對。今天立的沒有來。然後我們今天在討論的東西。假設是跟柴兒有關的。我們聊一聊之後。聊完了。然後你們三個都選擇。要加入這個柴兒的團隊。一起來拼。那立恩還在猶豫。這時候你們看得像小蜜蜂一樣。蹲蹲先打給她。了解立恩為什麼不總要加入柴兒的團隊。用柴兒的方式。然後琴琴呢。</p></section>
+<section class="transcript-row" id="t-002226"><time>00:37:06</time><strong class="speaker">EE（主講）</strong><p>可能在台北跟立恩喝酒的時候。跟她聊說。最近跟乾媽學了很多。所以才覺得說。這才一定會成功。然後後來呢。Mira她。跟立恩可能出去也是喝酒。她就講說。我跟妳講立恩。不要想太多啦。你又不是不斷吃乾媽。反正我們就一起來就可以了。這樣的三輪倒閉瘋。風風炸。她就加入了。哦。那還有一個。重點就是。你要去。爭搶這三隻小蜜。</p></section>
+<section class="transcript-row" id="t-002265"><time>00:37:45</time><strong class="speaker">EE（主講）</strong><p>如果我們是立恩同體的話。不太需要爭搶啊。因為你們會自己去做啊。哦。例如現在。我舉個例子。講我們現在都是同一條線。然後你說。想要讓王翔補到西口。那不就一樣的事嗎。你先去講啊。講一講沒有用。換吞吞。吞吞完了換Mira。Mira王換我。那就上西口啦。</p></section>
+<section class="transcript-row" id="t-002297"><time>00:38:17</time><strong class="speaker">EE（主講）</strong><p>這個是第三層啦。第四層。第四層就是。已經到了她買單之後的後期。就是例如像這個。人子加入Carol 的這個團隊嘛。這時候你要傳遞世界觀給她。你要傳遞這個世界觀。跟她例如。舉個例子。例如我們女人的世界。不只能這樣子。我們上班族。不是只能當上班族。我們可以下班。下班來創業。我們可以當一個vibe coder。我們可以做這個。</p></section>
+<section class="transcript-row" id="t-002338"><time>00:38:58</time><strong class="speaker">EE（主講）</strong><p>賺這個AI的這個財富時代。我們可以賺到這一筆。這是跟世界觀有關的。就是你要列出一個。很模擬兩可。但好像又可以做到的一個。跟世界接軌的那種目標。讓她去做。她就會。她心裡就會再強化一次。原來我加入Carol 的團隊。不是只有討厭男性。我在這裡找到了我自我價值。而且我現在不想要只當上班族。我想要跟他們一樣。我們女人不只是女人。我們女人不是只有在男人的世界裡。我們女人還可以環遊世界。所以我要賺更多的錢。</p></section>
+<section class="transcript-row" id="t-002380"><time>00:39:40</time><strong class="speaker">EE（主講）</strong><p>所以我現在要錄三口錄七口。第四層要做到這裡。然後你就會對這個團隊。開始有一種很特殊的情感。會有革命情感。那這個革命情感怎麼做呢。很簡單的做法就是。讓你試著去當辦活動的那個人。因為你付出越多你就會。例如。噸噸你不是有設計UBO的表單嗎。喔對阿。這個就是其中一個可以做的做法。</p></section>
+<section class="transcript-row" id="t-002420"><time>00:40:20</time><strong class="speaker">EE（主講）</strong><p>交給他來管你這個好。然後。我有跟。歷任剛剛有請你們拿那個。AI的那個主持稿吧。這也是一種做法。就是分一些小任務給你們。會讓你覺得你不是加入。你是在參與。你是一個有革命的鬥士。簡單來說就是找事給學生幹。學生就會覺得他自己是這個班上的好學生。我要為了這個班付出。我是老師。就這樣啦。第四層就是透過這些事情去做到。</p></section>
+<section class="transcript-row" id="t-002459"><time>00:40:59</time><strong class="speaker">EE（主講）</strong><p>那第五層呢。第五層就是。我覺得很多厲害的品牌都會做到的事情。或是很多厲害的人都會做到的事情。它會讓你發現其實你的敵人不是男性。以Kero的這個案例來說好了。一開始他不是用了這個。我們女生。帶小朋友。獨自擔心的這種角色吸引你。追蹤他嗎。到了後面。你加入他的團隊之後。開始打拼之後呢。你的敵人。他會把敵人變成你自己。</p></section>
+<section class="transcript-row" id="t-002497"><time>00:41:37</time><strong class="speaker">EE（主講）</strong><p>那不就跟第二層那個很像。就是。是不是因為我不夠好。是不是因為我怎樣。那層有點像是。行為的敵人。內在行為的敵人。你是被這些人控制住了。你被你的主管修辱。被你的朋友忽視。這個是。產生某種行為的敵人。這個第五層它比較像是。因為是你。所以你目前才做不到。所以你需要改變。有點像是之前。吞吞上那個狀態學的時候。他不是有那個。辱罵環節之類的嗎。</p></section>
+<section class="transcript-row" id="t-002537"><time>00:42:17</time><strong class="speaker">EE（主講）</strong><p>這就是第五層。這就是第五層。那我可能。嚇跑。嚇跑了。因為。狀態學可能是。有些是用罵的嘛。有些是引導你說出來。有一些是。點心你之後給你一些方法。有一些是讓你發現。不是只有你有這個問題。我們其他姐妹們也有這個問題。但我們都解決了。所以你也一定可以。所以你也一定可以。概念上是一樣的。但是。步法上不同。</p></section>
+<section class="transcript-row" id="t-002578"><time>00:42:58</time><strong class="speaker">EE（主講）</strong><p>你們覺得愛馬仕的。內在敵人是什麼。愛馬仕的內在敵人。應該是說。愛馬仕怎麼讓女性。讓女性這個內在敵人跑出來。然後打破她。</p></section>
+<section class="transcript-row" id="t-002603"><time>00:43:23</time><strong class="speaker">EE（主講）</strong><p>等一下。稍微想像力。怎麼讓女性這個內在敵人跑出來。對啊。就是。就像。像那一樣。就是她的衣服。要剪裁。要剪裁非常的什麼。以前好像女生都穿得很華麗。很柔順。然後做事不方便。不能像男人一樣。旁邊。</p></section>
+<section class="transcript-row" id="t-002632"><time>00:43:52</time><strong class="speaker">EE（主講）</strong><p>其他人有想法嗎。讓女性這個內在敵人跑出來。你們。你現在是愛馬仕的總監。你想像一下。你現在學了這個東西。哦。你要怎麼善用這個技巧。然後讓這些女性。發現她最大敵人在自己。然後去突破她。父太太全門。富太太全門的筆。富太太全門的筆。哇。她有那個喜馬拉雅性量包。哇。她有那個租窗包。然後她先生。</p></section>
+<section class="transcript-row" id="t-002673"><time>00:44:33</time><strong class="speaker">EE（主講）</strong><p>身價是幾十個億。這樣子。你是說善用比較。這件事情是嗎。對的。比較嗎。是嗎。我覺得有點像是。但我。如果以具體做法來說。好了。我會傾向用。配貨的方式去。激發這件事情。你想要對嗎。Mira也想要啊。跟隊也想要啊。那你可以配嗎。蔡小姐你可以配嗎。蔡小姐你可以配嗎。我讓給她。</p></section>
+<section class="transcript-row" id="t-002708"><time>00:45:08</time><strong class="speaker">EE（主講）</strong><p>那我要。我怎麼可以。配最高的那個給她。所以。配貨這件事情。就激發了你。心裡的發現敵人。是你自己嗎。因為我不夠有錢。我沒辦法配貨啊。幹不行啊。我。我。我再怎麼樣。懶怕一捏。我還是得配貨啊。因為我就想要這一顆啊。我不想要再。我不想要再。我跟其他那些貴婦的這個比較中。被比下去啊。所以她用配貨這個機制。讓你。發現了你的敵人。就是你自己。讓你自己去超越。所以你。好啦。老子。老娘配貨啊。要配什麼。圍巾。茄子。</p></section>
+<section class="transcript-row" id="t-002750"><time>00:45:50</time><strong class="speaker">EE（主講）</strong><p>手勢。配一配。拿到這顆包。你的那個。你的那個優越感就出來了。資本主義都很懂心理學的。</p></section>
+<section class="transcript-row" id="t-002771"><time>00:46:11</time><strong class="speaker">EE（主講）</strong><p>還有那種啊。時不時有恐嚇啊。小恐嚇啊。那個。蔡小姐。你是我們今年那個。愛馬仕的VIP。所以你有這個資格。可以去排我們現在這個。預定的這個。新年度喜馬拉雅包。你現在是第三順位這樣。啊對。你現在是第三順位。哦。滿壞喔。其實也不會太困難啦。就是。你這禮拜有沒有空來電商走走。是。看我沒有叫你消費喔。在消費。在消費。對啊。但我沒有叫你消費喔。我說其實不會太困難啦。蔡小姐。您這禮拜有空嗎。來我們電商走走。</p></section>
+<section class="transcript-row" id="t-002812"><time>00:46:52</time><strong class="speaker">EE（主講）</strong><p>啊幹不是又去花錢嗎。那我沒講啊。來了之後先給你情緒價值嗎。哦我們VIC。哦哦哦哦。啊你今天要吃什麼。要喝什麼。去準備。準備完坐下來。然後跟你介紹。我們這一集的新品是這個。然後讓你覺得重點。好像不是那個。耐克包。然後如果看你可能。快沒耐心的時候。再跟你講。耐克包。其實像很多人在搶。什麼什麼什麼。來洗你一下。然後你今天看了。就全部帶走。哦。我決定我要耍牌。其實這個東西。如果你學會了。你要轉。新品銷售很容易啦。</p></section>
+<section class="transcript-row" id="t-002854"><time>00:47:34</time><strong class="speaker">EE（主講）</strong><p>因為你很知道客人要什麼。你很知道客人要什麼。你也很知道怎麼操控你的客人。就是我現在跟你們分享這個東西。是蠻危險的。沒有沒有沒有。我還沒學會。我現在跟你們分享這個東西。第一個危險的地方。在於你們你們身上會有抗性。抗性。你會知道。所以你會比較不會被別人洗。因為我知道別人在玩什麼。呃。所以你會有個抗性。所以你你產生這個抗性之後。可能。例如啊。例如你以後你在拼那個。呃。康慕的那個。充病的時候。我去激勵你就沒有用。沒有用處了。</p></section>
+<section class="transcript-row" id="t-002894"><time>00:48:14</time><strong class="speaker">EE（主講）</strong><p>因為你已經有抗性了。你有抗藥性了。你有抗藥性了。超好笑。那是不是要再把。要打的更。劑量更多。打的劑量更多。不會啦。乾媽還有。你有1000招可以對付我們。一千招是不是。像。像。我跟。我跟琴琴就是那種。你只要。你只要。盧一下我們就會。就阿拉拉拉拉拉拉拉。那什麼什麼意思。那我跟琴琴都是那種。只要盧一下就會。好啊。哦。在跟我自我接受是不是。沒有啦。</p></section>
+<section class="transcript-row" id="t-002936"><time>00:48:56</time><strong class="speaker">EE（主講）</strong><p>因為我很清楚就是這種人。哦。Mina我就不知道了。Mina我盧不動。Mina是不是喜歡那種。有文字力的東西。文字力。地盧。我看。我看。黃山讓我不行喔。我是說像那種。比較具體。然後可以。讓你產生改變的那種文字。比如跟阿里說那個。如果你怎麼樣。然後可以DM我的那一句話。</p></section>
+<section class="transcript-row" id="t-002979"><time>00:49:39</time><strong class="speaker">EE（主講）</strong><p>應該是。給你的方向這樣子。具體方向。讓你知道怎麼做得到這樣。就是。那應該怎麼做。什麼步驟這樣。哦。就是具體能做的方法。方向。步驟。說明書。説明書。説明書會讓你有安全感。説明書。説明書讓你有安全感。説明書讓你有安全感。請給我你的使用說明書。這樣。</p></section>
+<section class="transcript-row" id="t-003012"><time>00:50:12</time><strong class="speaker">EE（主講）</strong><p>這就是這五層嘛。現在下一張節來了。就是。我之前在做社群的時候。我做了幾件事情。我先跟你們說一下。不同的東西。有不同的功能。像IG 的貼文。我把它的功能叫做。調頻。這什麼意思呢。就是讓你的價值觀。符合我的價值觀。以這個Carol為例。我現在我又沒看到她IG啦。但是我現在假想她IG可能會有一種。女性跟女性在一起很開心的樣子。的影片。</p></section>
+<section class="transcript-row" id="t-003053"><time>00:50:53</time><strong class="speaker">EE（主講）</strong><p>他們在討論事業的影片。他在分享他自己。可能很慘。過去可能很慘的影片。然後他這一週或者是這個月。跟他的團隊達標的慶祝的活動的影片。他去上課增進自己知能的這件事情的影片。這個主要的目的就是要調頻。讓你也變成這個樣子的人。這個就是。</p></section>
+<section class="transcript-row" id="t-003095"><time>00:51:35</time><strong class="speaker">EE（主講）</strong><p>貼文的作用。再來。限動要幹什麼。限動要幹的事情。就叫陪伴感。例如你今天看了他的貼文。然後看了他的這個貼文。或是影片。短影片。你覺得。他好認真喔。然後他今天就去上課。跟一群女生這樣子。我好想要加入。可是我不知道怎麼做。這時候限動出來囉。晚上他在做什麼。Carol 的真心花時間。他媽的。怎麼洗完澡之後。今天今天。我在什麼。很高檔的地方。然後泡了個澡。突然有感而發。他有感而發什麼東西呢。例如。他說其實我發現很多女人。</p></section>
+<section class="transcript-row" id="t-003137"><time>00:52:17</time><strong class="speaker">EE（主講）</strong><p>都可以走出自己。差別在於。他們有沒有願意跨出那一步而已。然後你就會把你之前看了他的貼文。這些價值觀。全部鎖住。被收斂到這一句話裡面。那我是時候應該要密一下。這個Carol呢。你們會不會聽完這一大段之後。不太相信人類啊。</p></section>
+<section class="transcript-row" id="t-003176"><time>00:52:56</time><strong class="speaker">EE（主講）</strong><p>然後你就可以這樣子去做啦。如果你會做的話。你熟練之後啦。這個就是限動要做的事情。然後呢。最可怕的是。例如有一些。看完限動還是沒有行動的人。怎麼辦。我要提供一個被動式的選擇。被動式的行動。就是先讓你加入我們的LINE社群。加LINE社群要幹嘛呢。你們覺得加LINE社群要幹嘛。加LINE社群。繼續洗。那怎麼洗。我們目的是要洗嘛。</p></section>
+<section class="transcript-row" id="t-003217"><time>00:53:37</time><strong class="speaker">EE（主講）</strong><p>我們怎麼洗嘛。就是。讓他。討論啊。然後可能營造那種。就是。共識的那種感覺。那請請跟米娜覺得呢。要怎麼洗。我覺得。就是裡面的互動的情緒。很稀少。你跟裡面互動。就是比如說。在那台外的社群。所有的社群裡面都沒有在走。或者是那些互動聲太多了。多到就是。可能一般上班。如果八小時。也偷拍手機回來後。</p></section>
+<section class="transcript-row" id="t-003259"><time>00:54:19</time><strong class="speaker">EE（主講）</strong><p>也不想看的那種。其實不能太多。也不能拍。然後裡面的內容。其實會讓你。</p></section>
+<section class="transcript-row" id="t-003269"><time>00:54:29</time><strong class="speaker">EE（主講）</strong><p>所以你的這個假設的情況下。比較不受控對吧。我們不太能控制社群的流量。它的討論量這些。他們討論什麼。也不太能控制。米娜你覺得呢。</p></section>
+<section class="transcript-row" id="t-003285"><time>00:54:45</time><strong class="speaker">EE（主講）</strong><p>你說如果是。我是把它拉到社群裡。</p></section>
+<section class="transcript-row" id="t-003298"><time>00:54:58</time><strong class="speaker">EE（主講）</strong><p>社群有其他學員嗎。有其他的粉絲。粉絲。對粉絲。利用其他粉絲。從中效應的概念。哦。蠻好的。那如果結合裡面。剛剛講的。我的做法會是這個樣子。你們可以聽聽看。這個社群呢。不用付費。誰都可以進來。但是。我在裡面要做的事情。不是讓大家討論。我會去帶貨。我會開團購。我會開團購。有一種。那種金色配料。才有。會讓你有點。尊榮感。尊。</p></section>
+<section class="transcript-row" id="t-003340"><time>00:55:40</time><strong class="speaker">EE（主講）</strong><p>那種VIP感。然後又不用花錢。但是我跟他講的。被動式的嘛。為什麼我要開團購。因為我要做兩件事情。第一個。我要做服從性的這個測試。服從什麼。看你會不會為我這個人買單。這是服從性測試。第二個。就是用米娜剛剛講的。這個從中效應。我現在開了一個團購。一定會有人在裡面。討論這個東西好用。或者是。錯到了。很開心嘛。你看啊。有人拍自拍。或者是這個產品到貨很開心。然後用起來真的很好用。你是上班族。你看到這個東西之後。比你看那些知識文章。</p></section>
+<section class="transcript-row" id="t-003378"><time>00:56:18</time><strong class="speaker">EE（主講）</strong><p>你會覺得更有價值。你是不是有戴胖哥的裙子。沒有我沒有戴胖哥的。我胖哥的裙子。都是像你說的這樣。胖哥是誰。一個做衣服的。你知道。然後他就是也是有看自己裙子。然後他就做自己的品牌。然後。也是大家就是會敲碗。我不想他是裝甲還是真的有人真心感。可能有人是裝甲還是真心感。可能有人是裝甲還是真心感。可能他在什麼時候要出防曬衣。類似這種嘛。平常替衣好好穿。這個很。多耶。</p></section>
+<section class="transcript-row" id="t-003421"><time>00:57:01</time><strong class="speaker">EE（主講）</strong><p>一出了以後。他就是現實預購嘛。哦大家要搶風嘛。就是大家會說。要以下單以下單。是給胖哥。我唱完胖哥做旅白什麼的。就是。所以如果我們要做設計。就是要參考胖哥這個模式。我們現在找到對標了嘛。就是這樣子做。那你。為什麼我要做這件事情。我解釋一下。當一個人如果他有習慣性。為你買單的時候。你賣什麼他都會買哦。這很可怕哦。所以我。所以你們如果把這件事情。放在平常的日常上的話。你可以。</p></section>
+<section class="transcript-row" id="t-003462"><time>00:57:42</time><strong class="speaker">EE（主講）</strong><p>善用這件事情是。例如以妄想來說好了。就以妄想。他還不是夥伴之間。你可以跟他付一次飯。然後讓他付錢。讓他為你請請賣單。然後跟他講說下次換你請之類的。但他已經有這個。為了你付錢的這個經驗了。然後會越付越大。哦。不是。要怎麼讓別人要把你付錢。都給他啊。很難嗎。很難嗎。你那個。就是。不是啦。我絕對你找人家出來出來。然後欸你付喔。這樣子。超怪。他不會這樣講。</p></section>
+<section class="transcript-row" id="t-003504"><time>00:58:24</time><strong class="speaker">EE（主講）</strong><p>他覺得你請賬。他不會這樣講。可是你可以把遊戲化。你這禮飯有沒有碰我們去吃飯。我跟妳玩個遊戲。我跟妳玩個遊戲。小鈴鐺。等一下輸了就這樣。或者是。或者是那個啊。今天這餐我請下一餐給你啊。我先出嘛。我沒有叫你先出。我先出啊。哦哦哦哦哦。而且我會很。我很靠腰哦。我會出那種。讓你有點愧疚感的哦。例如我今天吃。客單價一個人兩千的。我幫你出。你下次你可能找我吃兩百塊的嗎。不太可能嘛。</p></section>
+<section class="transcript-row" id="t-003547"><time>00:59:07</time><strong class="speaker">EE（主講）</strong><p>至少要一千多。接近那個價位的對吧。那你是不是就有為我。你就有為我買單兩千塊的這個經驗。下次就變四千六千八千一萬。哦哦。所以我做LINE 社群。團購也好。這種。帶貨也好。我的目的是服從性測試。然後讓你習慣為我這個人。為我這個品牌買單。這是我會做的做法。</p></section>
+<section class="transcript-row" id="t-003581"><time>00:59:41</time><strong class="speaker">EE（主講）</strong><p>然後這件事情玩樂之後的下一件事情。你要開那種私人會議。類似我們現在這個這個樣子。要用Zoom。一定要用Zoom。或者是那種Google Meet。這種有線上露臉的這一種。一團一大群人的這一種。可以讓你們截圖。去發現動。然後@我@大家這樣子。讓大家有更多的病毒式的這個擴散。發現說。我們這邊有一群人正在發光發熱。然後就會有新的人。被Ig的明天洗到。然後又來了。就這樣子深深不息。</p></section>
+<section class="transcript-row" id="t-003620"><time>01:00:20</time><strong class="speaker">EE（主講）</strong><p>所以開這個會議最主要的目的。我不是我們下這一場。我是說講著我們未來有這個女力的課程。我們有一個女力女講師在上面講話。然後我們大家。先跟大家打招呼。然後可以上課。上課之後大家一起截圖。很開心。然後你們就各種他媽的這種發現動。那種拍抖音。病毒式的傳播。我們又有新的人來了。來付錢。所以我做這個線上的。女力的會議。然後讓大家去做這限動的目的。是要病毒式擴散。是要找新的池子。找到新的魚。</p></section>
+<section class="transcript-row" id="t-003661"><time>01:01:01</time><strong class="speaker">EE（主講）</strong><p>名義上好像是女力來教課。但其實是在利用這些人。免費的廣告。這是後續的後面的行銷操作的方式。所以我總結一下。限動。貼文是調頻嘛。讓這些有同樣價值觀的人。他們會加入我們社群。讓他們彼此找到彼此。這蠻重要的喔。UBO創業基地是什麼。想創業的人。一起來UBO嘛。那想來的不就是同品。</p></section>
+<section class="transcript-row" id="t-003703"><time>01:01:43</time><strong class="speaker">EE（主講）</strong><p>同品是什麼。想創業的人呢。彼此找到了彼此。所以你們在那邊認識了彼此嗎。第二步。各部限動的這一個日常感。就是收縮那個。貼文。貼文的這個姿勢。然後讓他有被陪伴到。有講真心話這種感覺。其實你看你們那天不是看到那個。Edan發那個耳機的東西。會覺得好玩。他的人感就增加了。嗯 分享生活。分享生活啊。人感就增加了。那思域呢。就是賴社群這一種。</p></section>
+<section class="transcript-row" id="t-003744"><time>01:02:24</time><strong class="speaker">EE（主講）</strong><p>你們在裡面也是幹部。你會有一種身份認同啊。所以你會選擇。你不是UBO的會員。你在那邊是核心的幹部。你在那邊有身份地位的人。下一步。我的話我是做線上會議。讓你們病毒室傳播嘛。對吧。Edan做的就是。讓你們去參加UBO的那個聚會。然後去上課。聽他講。然後拍拍影片。拍拍照片。然後去發。這是一樣的事情。邏輯是一樣的喔。然後最後一步就是會產生我們的共同語言。以我們像這個。我們像四五個人的那個小聽為主。</p></section>
+<section class="transcript-row" id="t-003785"><time>01:03:05</time><strong class="speaker">EE（主講）</strong><p>我就以現在我們也在講話這四個人啊。我們今天的共同語言就是喜嘛。我捏手臂。捏手臂。什麼捏手臂。捏手臂。這件事情今天來。那也是五個人的語言嘛。所以到這一步的時候。它這個核心圈其實已經很穩固了。它這時候已經不是社群了。它是一個部落喔。哇部落。它已經變成一個部落了。你沒發現嗎。那天我們不是出去玩。</p></section>
+<section class="transcript-row" id="t-003826"><time>01:03:46</time><strong class="speaker">EE（主講）</strong><p>後來我說要做財務的時候。你們不是也很興奮。想要一起做嗎。不就是。等於是我成交了你們嗎。對啊。所以前面這些事情都做到之後。成交它會自然發生的喔。所以其實成交。你知道你們那天成交。我成交你們的關鍵。其實不是賣你們的財額喔。是你會願意。投票。投給這個事業。好像我跟依依一起做這個財額。</p></section>
+<section class="transcript-row" id="t-003868"><time>01:04:28</time><strong class="speaker">EE（主講）</strong><p>我會不一樣。我會有不一樣的生活。我會有不一樣的這個。可能性。所以其實你們那天說有興趣。你們投的票是投這個。不是產品本身。媽媽的誰對財額有興趣。對啊。但我們對於我們要改變的。我們要做一個新事業。我們有這種不確定感。雀躍感。可能性的時候。你會願意投票啊。所以重點是這個。所以你們在想。不管是康樂富還是康末的時候。也是要變成這個樣子。人家就會覺得說。喔幹。我跟秦晴。我跟尊重。</p></section>
+<section class="transcript-row" id="t-003910"><time>01:05:10</time><strong class="speaker">EE（主講）</strong><p>我跟伊拉。喔他媽的。我做這些東西。好像會。不一樣耶。像玉宏他常用的就是。一句啦。他不會捏手臂。他說。對不對。你看。幹。兄弟。我們要發了。我跟你說。這一波我們要發了。馬上想到他的聲音。馬上有喔。有有發熱。那這些都有一個共同的邏輯。就是讓別人對於這些不確定性。有一種興奮感。期待感。他就願意投票啦。</p></section>
+<section class="transcript-row" id="t-003948"><time>01:05:48</time><strong class="speaker">EE（主講）</strong><p>這就是今天想跟你們分享的東西。所以。痾痾你問我說。你剛不是有問我一個問題。你說需要。本身就是QL。那我反問你。我們現在的世代。我覺得要成功其實很簡單啦。你腦袋也邏輯。腦袋也邏輯。只要有一個邏輯。叫做反向工程就可以了。你看我剛剛在分析。我們剛剛在分析那個名片的時候。我是不是在做反向工程。他為什麼要講這句話。他想穿搭什麼。所以。像我。你現在反問一下。</p></section>
+<section class="transcript-row" id="t-003990"><time>01:06:30</time><strong class="speaker">EE（主講）</strong><p>QL是怎麼稱為QL的。QL怎麼稱為QL。QL就是。有人追捧他。他就會稱QL。那如果沒人追捧他。就不行了嗎。沒人追捧喔。他能不能做到。剛剛我分享的這幾件事情。就變成QL。也可以嘛。再說我好了。我意也好。幹嘛也好。我怎麼變QL。就是。你的。你的理念有人追隨喔。那要怎麼找到裡面有人追隨。不就是先寫貼文。讓別人認同我的價值觀嗎。</p></section>
+<section class="transcript-row" id="t-004033"><time>01:07:13</time><strong class="speaker">EE（主講）</strong><p>哪有我們日常的生活。跟他一起陪伴。讓他喜歡我這個人。他就追隨我了。追隨我之後我就做了這個私群嘛。我之前做的私群就是LINE的付費社群。有人會在裡面討論創業也好。我討論一些東西也好。快要吧。我後來就在這一群裡面找到了。初始的早鳥。所以後來做了NFT社群嘛。我把社群擴大了。從原本只有50個人社群。變成。上千個人嘛。所以我就讓50個人做病毒是傳播。不就是來了上千個人嗎。那不就變成KOL了。就是。</p></section>
+<section class="transcript-row" id="t-004072"><time>01:07:52</time><strong class="speaker">EE（主講）</strong><p>所以回到你那個問題上。不需要原本就是KOL啊。因為每個人都可以變成KOL啊。但是沒有know how啊。但你們現在有啦。我剛剛講這些東西。反正AI幹一幹。逐字稿錄音。那些分析完之後。有一個做出一個說明書。其實你們自己都可以從自己的KOL啊。</p></section>
+<section class="transcript-row" id="t-004096"><time>01:08:16</time><strong class="speaker">EE（主講）</strong><p>對吧。我剛剛講這整道其實就是說明書啊。而且是我。我一一的說明書喔。因為我過去做社群都是這樣子做的。所以我剛剛是跟你們拆解。我過去做社群的。不管是技法也好。引導也好。怎麼樣子。做每一個動作。讓別人買單。或者是增加。連目的性都跟你們說啦。K文 調頻。限動是幹嘛。陪伴。陪伴。那私群呢。私群嗎。私群。LINE 群。</p></section>
+<section class="transcript-row" id="t-004138"><time>01:08:58</time><strong class="speaker">EE（主講）</strong><p>私群。私群就是那個。服從性嗎。服從性嗎。服從性。測試。讓你習慣為我這個人買單。後來要出產品就轉成交啦。就這樣而已啊。就四條路而已啊。全選IG貼文。讓喜歡你的人認同你。按讚你。再發限動。讓這些人更喜歡你。讓人家覺得你是有人感的人。讓人家每天都看到你。你是陪伴著他的嘛。第三步就是。導到LINE 群了嘛。導到LINE 群裡面做服從性測試。帶個貨。發個小東西。出個小彈品。他們習慣買單你。第四步就帶來看物了吧。</p></section>
+<section class="transcript-row" id="t-004179"><time>01:09:39</time><strong class="speaker">EE（主講）</strong><p>就是這樣而已啊。沒有很難。我之前做康復也是這樣做的喔。你們現在在想什麼。你們現在在想什麼。我在想頓隊有沒有錄影。有啊我有啊。他從中你在想什麼。</p></section>
+<section class="transcript-row" id="t-004212"><time>01:10:12</time><strong class="speaker">EE（主講）</strong><p>就是。怎麼講。在想什麼。實踐吧。然後還有就是。實踐。沒有我在想。人格特質。人格特質。就是。比如說像一個人格特質。或是日紅人格特質。或是一生人格特質。或是一生人格特質。就是。會散發出一種。讓人很有信任的感。然後。那為什麼要什麼挑戰。因為我就在想說。那我怎麼樣可以做到想像。専格特質。我覺得。呃。我先。我先不講。請請你跟。屯屯啦。你還有這個特質喔。</p></section>
+<section class="transcript-row" id="t-004258"><time>01:10:58</time><strong class="speaker">EE（主講）</strong><p>你有這個特質喔。而且很特別喔。非常特別喔。非常特別。很好很好。其實你善於幫別人做決定。你現在是在給我角色在錄嗎。呃。我是在講我真實的觀察。你那天不是有買玩具給我嗎。哦。那天大家不是說。不然幹嘛跳個玩具什麼的。欸到玩具攤了這樣子。然後你就。你就直接提議說。那幹嘛你。</p></section>
+<section class="transcript-row" id="t-004298"><time>01:11:38</time><strong class="speaker">EE（主講）</strong><p>跳個玩具嘛。然後到後來你不是去結帳嗎。你跳出來了。你在這四五個人裡面。你跳出來去做這件事情。這個本身就會產生信任感喔。沒錯。超帥的那一幕。超帥的啊。那一幕超帥的啊。所以我覺得。你有這個特質啊。就是你能讓別人。在你平常可能。不經意的一些小舉動。</p></section>
+<section class="transcript-row" id="t-004340"><time>01:12:20</time><strong class="speaker">EE（主講）</strong><p>讓他對你有信任感。那這個東西可能。因為我跟你相處沒有到很長。但是。所以我不太知道說。你的說話的那個。習慣。或者跟人家互動模式是怎麼樣。但是我觀察到就是。你可能話不用太多。你光是一些行動。人家就對你有信任感。通通有聲啊。你說我對你有這種感覺嗎。對啊。有產生。沒耶。有喔。類似的經驗。然後產生。或者是增加的行動感。等一下喔。</p></section>
+<section class="transcript-row" id="t-004378"><time>01:12:58</time><strong class="speaker">EE（主講）</strong><p>我一時間也想不到。</p></section>
+<section class="transcript-row" id="t-004397"><time>01:13:17</time><strong class="speaker">EE（主講）</strong><p>確實。現在都改喝全能飲。超好的。一包啊。我今天是。我今天是早上喝。那個。雲光銀跟美眼影。現在是改成。早上喝一包全能飲。然後晚上才喝個。晚飲或雲光銀這樣。我真的。天啊。那個有比較好耶。對不對。那個廁所也會比較好。我也還還好嗎。</p></section>
+<section class="transcript-row" id="t-004438"><time>01:13:58</time><strong class="speaker">EE（主講）</strong><p>我覺得應該現在有好多。但現在還是有個地方。很難看。那那地方以前都還好。天明明。我今天還要一點的錢。你懂嗎。但是都快要做很厲害的啊。真的喔。那個。那我做公關耶。不。我送人就送。不是送伙伙伴。我再送伙伙伴喔。送他。那他拿去送他保障媽媽。到保障媽媽。參加爸爸媽媽。</p></section>
+<section class="transcript-row" id="t-004479"><time>01:14:39</time><strong class="speaker">EE（主講）</strong><p>對他的產品的信任度。他就會有心想來。看他不做。可是你給他吃一陣子的有效啊。他媽媽很快啊。他媽媽一貼隔壁就跟他說。喔你這哪來的。怎麼那麼有效。他就被增強到了嘛。他媽媽就變成我的小蜜蜂了嘛。所以你看我。我是什麼東西。其實不是。我是。我是把這東西給他。讓他媽媽來當我小蜜蜂。</p></section>
+<section class="transcript-row" id="t-004515"><time>01:15:15</time><strong class="speaker">EE（主講）</strong><p>可是你是送給。一間。茶戶的夥伴。我送給飲料的夥伴。</p></section>
+<section class="transcript-row" id="t-004524"><time>01:15:24</time><strong class="speaker">EE（主講）</strong><p>我也會做這件事情。因為我是做更。更特別。因為我們之前是做。例如。你加入之後嘛。沒關係我跟你說。我現在換一組煙霧給你。因為到貨要兩三天。你先帶回去喝。還有女朋友嗎。還有他媽媽還沒在保養。難道我再賺兩組三組。他很願意花這個錢買人家的錢。很厲害喔這個。對啊。因為他懂浪力啊。他看的不是當下那一筆八千塊的推薦獎地。他看的是。你只會有信心之後。你會帶一大堆業績來。</p></section>
+<section class="transcript-row" id="t-004566"><time>01:16:06</time><strong class="speaker">EE（主講）</strong><p>他看的是這個。我之前。我之前在充電的時候。我會當活動啊。我的活動是。你充鑽石我送你一隻來送。最新的。哇。如果他因為你是剩那兩顆賺的話。我就送你兩隻。哇。超級大蝦子耶。對啊。就跟全部的。狗拜討話。沒有送上去的人是不是就送他。沒送上去的人是不是也帶來新的業績。</p></section>
+<section class="transcript-row" id="t-004606"><time>01:16:46</time><strong class="speaker">EE（主講）</strong><p>我那時候送iPhone送很多欸。送這送超多的。我iPhone應該買了。送出去應該買五六十萬有。哇。那如果沒到五十六十萬。不會讓我賺到。那我賺到。再看護照就覺得。哇。我記得第一次是。這個是。葉龍敲我的。哇。如果你不要小看。上面是iPhone。他帶來的裂片。可能是你想不到的。我就試試看。</p></section>
+<section class="transcript-row" id="t-004648"><time>01:17:28</time><strong class="speaker">EE（主講）</strong><p>但是我就送。第一次判吧。但是判的時候。我就很快上片。然後賺了。那個應該要七八十吧。但送三隻。三隻好像是十萬塊左右。我送出十萬。但是我賺了七八十萬。那他怎麼不送呢。繼續送呢。我一起來送。他太難了。你想到沒有工作。很多。然後那時候公司。不知道怎麼做那麼快。然後人那麼多。就邀請我上公司那時候的節目。直播。我就。我就。我就有講到說。我新人來的時候。我都有給新的紅包。就是他只要開戶。我就給紅包。</p></section>
+<section class="transcript-row" id="t-004690"><time>01:18:10</time><strong class="speaker">EE（主講）</strong><p>他只要上聘。五星。我就在補紅包。然後有上算什麼。我就送送五星。我講到這一段。後來就因為我講了這一段之後。那個直播就被嚇下了。就被嚇下了。總是講說那個是。各團隊私底下的做法是OK的。但是如果再公開講的話。會有人在下線在扣腰。</p></section>
+<section class="transcript-row" id="t-004714"><time>01:18:34</time><strong class="speaker">EE（主講）</strong><p>但為什麼乾媽這個團隊都有送。狂奪的那個。那我要過去。所以。那個直播就沒有留下來。所以。直播才剛結束不到。十分鐘二十分鐘吧。那直播長就散掉了。那也不是我講錯話。是因為我們前面在對焦粉的時候。本來就沒有講到這件事情。所以公司也沒怪我。只是說那個東西。就是這樣子。就是我剛剛那邊講的這樣。那個是私底下操作可以的。</p></section>
+<section class="transcript-row" id="t-004755"><time>01:19:15</time><strong class="speaker">EE（主講）</strong><p>大家其實也都這樣做了。你看到做得好的心。比你們都這樣做了。那我好奇。就是又很常。那個時候。我第一次有時候。他們都會拿那個叫。用家裡的那個叫做。所以。他第一次都分享了。第二次都分享了。一個閨密。然後下整個月分享給一個。在以後。他就。就不用送了。就是。這麼大就幫他賺錢。然後。人手後百萬。可是。如果你看。他。男朋友放左邊。你再換人一下。那他右邊。他就配一個。</p></section>
+<section class="transcript-row" id="t-004797"><time>01:19:57</time><strong class="speaker">EE（主講）</strong><p>再把他追蹤出來。我右邊丟了個五千多萬下去。那我是五千多萬。那你是我兩百七幾萬的。的。制度的。欠益的方案。我丟了一個。我丟了一個千斤下去。所以是你丟給他的。是我丟給他的。然後他四隻腳背在boss。哦。那我丟給他。因為我那時候我在充聘。我不可能丟我的左邊。因為我左邊是大邊。那時候小邊在右邊。我只能丟右邊。我只能丟右邊。</p></section>
+<section class="transcript-row" id="t-004836"><time>01:20:36</time><strong class="speaker">EE（主講）</strong><p>所以我丟了一個陌生千斤。然後我煮下去。天降給他。哦。那他才是三兩三個人。就真的。直接去。快到靈修了。他現在好像。到現在好像都還沒回來。我也是聽。聽一架一架。他就這樣。因為上次我就被問了一個。然後我就要看。那高手這樣子就可以。不用工作。就算不出。而且有當媽家群。他。底下的五星專案。基本上就是我所有的五星專案。哦。五星專案就是快兩百多萬。入場就是五星了啦。</p></section>
+<section class="transcript-row" id="t-004878"><time>01:21:18</time><strong class="speaker">EE（主講）</strong><p>契念的方案啊。哦。我的五星專案總共才五百六個吧。有四個他底下。哦。哦。不是我說不管了他。是我只管他一個給他。但是因為五星專案的人。基本上他帶來的人。也是五星專案。哦。那他在千斤嗎。那他自己沒辦法談五星專案。就那時候都是我跟綠紅去談的。我那時候跟綠紅。五星專案公司還當他的時候嗎。我跟綠紅是五星專案王啊。你怎麼可能就跟五星專案啊。你怎麼可能就要跟五星專案啊。</p></section>
+<section class="transcript-row" id="t-004920"><time>01:22:00</time><strong class="speaker">EE（主講）</strong><p>因為七頭都不下來了。七頭彈不下來了。七頭彈不下來了嗎。不算是七頭彈不下來了嗎。那不算是七頭彈不下來了。不算是七頭彈不下來了嗎。你為什麼不是七口啊。我覺得連七口都很難。很難嗎。那咋的。很難啊。我給你一個情境好不好。你講一下。現在有一個新的人。他是工程師。收入大概四萬左右。然後他本身比較沒有自信。你覺得談這個人七口難不呢。你覺得談這個人七口難不呢。</p></section>
+<section class="transcript-row" id="t-004961"><time>01:22:41</time><strong class="speaker">EE（主講）</strong><p>哈哈哈哈哈哈。我覺得難啊。因為七口我當時來講。其實很大的力量啊。那你真真七口啊。對啊。但是真真七口。對啊。對吧真真。對啊。真真不。我那個時候。我那時候第一次見到你們的時候。在台北看了。所以我問村村說。那所以。為什麼會想要加入。然後那個村村就說。是因為。</p></section>
+<section class="transcript-row" id="t-005002"><time>01:23:22</time><strong class="speaker">EE（主講）</strong><p>你不知道可以交付家人。什麼交付什麼交付家人。就是我那個時候。在進入會議室。然後。然後。我那時候是村村。第一天被產。結果沒想到。他已經加入一輩子了。我那個時候不來是一輩子。然後。我就想問村村說。那是什麼樣的原因。在想要上我。一段裡。被人家那裡。然後。村村就說。因為。那個。那時候提到說。這個是可以交付家人。可以交付家人。然後。他是一個人交付的孩子。我覺得很多方面。</p></section>
+<section class="transcript-row" id="t-005043"><time>01:24:03</time><strong class="speaker">EE（主講）</strong><p>我覺得。照顧家人是一個點。然後。我那時候。那時候還有。別的點。我先講。那時候加到三。三口一線的狀態好了。三。三口一那時候是。呃。三口一那時候是怎樣。就是加。加七我覺得太硬。然後。加。加一口的話。我都覺得就是。就是。感覺就很沒。很沒懶趴這樣子。那是什麼話。你讓你。怎麼樣的話。你讓你覺得。你加一口。很沒懶趴。就是那個。什麼樣的聲音。沒有。</p></section>
+<section class="transcript-row" id="t-005085"><time>01:24:45</time><strong class="speaker">EE（主講）</strong><p>就是那時候他們就是。那時候。那時候。立恩。我忘記立恩還幹嗎。一開。他。他就是直接問說。那你要加三還是加七。哦。那沒有。他沒有給你一的選項。我問的。我問的。就是。這個啦。然後再來就是。我想一下喔。你看一下喔。他就是。這叫折衣法則吧。對啊。就是這種感覺。你再加三顆蛋。還加兩顆蛋。那種概念。你再加三顆蛋。對啊。這種感覺啊。然後。然後我覺得還有。那時候還有一個。欸我想一下。其他點的話。</p></section>
+<section class="transcript-row" id="t-005127"><time>01:25:27</time><strong class="speaker">EE（主講）</strong><p>是。我覺得就是。前面他們。他們就是很。就是。前面很會捧啦。他們會捧你。他就一直捧你啊。他就捧到你覺得就是。就是你就覺得自己是一個。真的是一個很厲害的人。這樣子。然後。然後這時候如果。人家都捧你捧成這樣了。結果你就說。OK那我加一口試試看。然後就覺得。幹聽起來超爛的。哦。這是拿點自尊心的部分。我覺得自。那時候自尊心。站的力超大。那算這個。我先暫停一下。我跟你們分享。</p></section>
+<section class="transcript-row" id="t-005169"><time>01:26:09</time><strong class="speaker">EE（主講）</strong><p>我還怎麼丟好不好。因為你們以後可能很常用到。這個東西。我都叫它。假設成交法。哦。我舉個例子。我叫Mina。現在還沒成交。我會帶Mina去。可能台北公司。帶去台北公司。這時候。我會先帶Mina去認識櫃台。我跟櫃台的姐姐。妹妹說。那個。那個。請請啊。我跟你介紹一下。這個是我的新夥伴。叫Mina。然後。然後看他。然後看他這麼漂亮。他其實很會做生意。很會做人。他還是那個IG 的那個小粉紅。這時候過來就說。</p></section>
+<section class="transcript-row" id="t-005212"><time>01:26:52</time><strong class="speaker">EE（主講）</strong><p>真的假的。媽媽真宗。歡迎你。歡迎你。他是不是第一家都覺得很高。然後第一家都覺得自己很高了。後來我就說。他有哪個會議室是現在有空的。我今天一定要。一定要是那種很舒服的會議室。因為我們Mina真的是。太那個。要我們好好的VIP對待。然後。然後。教室都開完嘛。要去教室的時候。就是說。以後再麻煩你喔。那個Mina會很常進我們公司。因為他很有慧根。很有慧眼。差一個很智慧的女性。</p></section>
+<section class="transcript-row" id="t-005250"><time>01:27:30</time><strong class="speaker">EE（主講）</strong><p>那以後我們會在公司場遇到。再麻煩你。你照顧我。這樣。然後這時候就繼續。彈彈彈彈彈彈。然後Mina被彈的時候。他如果不加。他就會想再看。我等一下怎麼面對那兩個櫃台。他怎麼跟那兩個不來說。我今天以後不會再來。你要怎麼跟他們講說。其實我。不是個咖嚇。我連。我連這個Eco都不想要加入。所以。剛一群人在稱讚你的時候。你。你腦袋想的是。如果我拒絕了這個。我的稱讚會被收回去。</p></section>
+<section class="transcript-row" id="t-005292"><time>01:28:12</time><strong class="speaker">EE（主講）</strong><p>那你每次很好用喔。所以。這是我會做的事情。所以我之前這樣子做。效果很不錯。跟班你繼續。然後。然後3到7那一段呢。那3到7那一段呢。就是。反正那3到7那一段。就是他們也是。打電話來跟我談這樣子。然後。我那時候想的是。就是。就是。</p></section>
+<section class="transcript-row" id="t-005334"><time>01:28:54</time><strong class="speaker">EE（主講）</strong><p>幹我都。我都加。其實我。我3都丟成那樣子了。然後。而且又是擺成那種。準備要加7的狀態。那。有想說就是。就反正就做啊。這樣子。就是。反正以後也是會做。然後。那時候很猶豫啦。但是想說。就是幹都已經擺成這樣了。哪怕捏一下還是。還是。還是加一下。</p></section>
+<section class="transcript-row" id="t-005361"><time>01:29:21</time><strong class="speaker">EE（主講）</strong><p>那你說是。今天在美國。然後我。跟。Edan還有裕虹。我們三個人打電話。哇。你很大尾嗎。三打一這樣子。現在你很大尾嗎。那你也。那你也。不是。爐一爐就可以啊。沒有啊。就是。爐一爐就可以的人。才會。才會。就是。最後還是會加。爐。爐不動的人。你怎麼爐啊。都沒有用啊。我們。我講一下那一陣子。我們做。簽這件事情。</p></section>
+<section class="transcript-row" id="t-005402"><time>01:30:02</time><strong class="speaker">EE（主講）</strong><p>我們。我幫Edan還有裕嗎。我們三個人。因爲那時候要幫Edan衝到那個。金賺了。那同時也在找有沒有有潛力的這個。會員。我們還沒有挖掘到的。所以那時候就挑了幾個名單。是我們覺得。真的有發展潛力的人。我們才打電話出他起啦。哦。看穿你很有潛力哦。對啊。你也有在看好欸。再跟他們三個。哇。那你們日本做的疑問是柳城啊。那因為那個時候。Edan。我們看到為什麼Edan這個講說。</p></section>
+<section class="transcript-row" id="t-005443"><time>01:30:43</time><strong class="speaker">EE（主講）</strong><p>因為。那個柳城的身份的問題。那因為他做那個洗車的那個嘛。二代嘛。他本來是朋友跟那個。因為他也在。因為他也在他家裡學做業務。所以他。他的條件應該是比TUNTUN好的。所以我們那個時候。本身先打給柳城。但是後來就是因為。有一次我幫柳城去認識兩個老闆嘛。那兩個人。都不是個卡小啊。就被那兩個老闆讀到了。哦。就是我們比較。提出啦。</p></section>
+<section class="transcript-row" id="t-005484"><time>01:31:24</time><strong class="speaker">EE（主講）</strong><p>對啊。那個三個去處理一個的那個效率很。效率很高欸。因為他們很大。這樣跟他們講。所以我後面也會輸。我們那時候。真的。我跟裕虹跟Edan。去處理的時候。我記得是全部成交欸。我覺得基本上應該都會欸。如果是想到我。我一定也不會。我們有講那個。我們有講那個痛點。就像大家前面講那個。那邊有說好。另外一個要說對阿你看。提出證據。然後聽完證據之後。</p></section>
+<section class="transcript-row" id="t-005526"><time>01:32:06</time><strong class="speaker">EE（主講）</strong><p>這個米娜再出來細細喊話一下。啊你不要想那麼多啦。加就對了啦。</p></section>
+<section class="transcript-row" id="t-005538"><time>01:32:18</time><strong class="speaker">EE（主講）</strong><p>其實我覺得。我。我。我覺得。現在有上台線喔。我覺得真真正難談的。應該只有兩件。就是我。遇到真正難談的就兩件了。我不是說那個啊。我不是說沒加入的喔。沒加入當然很多。但是。真正我真的覺得物理上。覺得很難談下來的。就兩個啦。然後他媽這兩個都利恩的人。因為這些利恩會騙炮我啦。會騙炮我說。那個啊。</p></section>
+<section class="transcript-row" id="t-005580"><time>01:33:00</time><strong class="speaker">EE（主講）</strong><p>他正在騙炮我。他媽的。他你知道怎麼綁架上線。他說。幹我跟你說。這個人真的很屌。他坐起來絕對。好大。我說喔。這個人你絕對要來嗎。他說喔。這個人真的要來。剛剛呢。我們真的很需要你。而且我跟你說。這個人我已經。他大概就這樣子嘛。我就要騙炮我其實。然後就說。這個兩個超難談的。一共是他室友啦。他現在已經一點過了。他那個。打過的那個室友。就知道。他現在的室友啊。對啦。他有被騙過喔。他沒家嘛。對不對。</p></section>
+<section class="transcript-row" id="t-005622"><time>01:33:42</time><strong class="speaker">EE（主講）</strong><p>我不知道是不是同一個人。是他宿舍的室友。宿舍的室友。天天的看起來不一樣。戴個帽子。你只知道他媽。就是什麼。外表看一下不起來。然後晚上打過很大聲。那是這種感覺吧。然後。然後。那天。那天遲到。遲到完之後。又來踢館。</p></section>
+<section class="transcript-row" id="t-005648"><time>01:34:08</time><strong class="speaker">EE（主講）</strong><p>他就反對型人格。就對了。他是超級反對的。但是。我真的覺得很難談的。但是他談五分鐘。我就想把他空走了。難怪啊。因為那個時候。我過去聊天。聊到什麼。他講到他室友。我就說。阿你有沒有談你室友。他沒跟我說。他談過。他直接說。不可能。這個人不可能。然後。因為這個人。Erica也認識。因為這個人。當然Erica也認識。然後Erica。因為他們。是資安有對接。Erica。這不可能。這個人超難的。不可能。這不可能。對啊。然後基本上。槓筋都不太好談。</p></section>
+<section class="transcript-row" id="t-005683"><time>01:34:43</time><strong class="speaker">EE（主講）</strong><p>槓筋。槓筋。槓筋啊。你們身邊有槓筋嗎。有啊。可是他需要沒人計。沒人計喔。他已經拿出場了。其實女生做這個。應該要很好做的。可是。那是男杖筋也一樣。所以我們就遇到一個男杖筋。然後都在。我想跟他講。可是我自己以為很懂。然後。哦。哦。這種很多啦。尤其這個女生談男生。都會有這種。有這種問題。對啊。尤其他把你當下的時候。沒錯。所以這個時候。我要怎麼扭轉。</p></section>
+<section class="transcript-row" id="t-005725"><time>01:35:25</time><strong class="speaker">EE（主講）</strong><p>我的做法是這樣子。我如果是女神。我要去害他。海他就是什麼。稱讚他。海啊。海王啊。海他。我要去害他。勾他手臂。老公。例如現在。先去吃飯約會。但是不要太像男女朋友。他是。他是我朋友的先生。不能。朋友的先生啊。因為他們兩個是夫妻。然後我覺得。我把他先生搞定就可以了。因為他先生。就是反對型的一個。然後比較麻煩。那這比較難啊。那這比較難啊。我先去找。我先去找。我跟他先生。</p></section>
+<section class="transcript-row" id="t-005767"><time>01:36:07</time><strong class="speaker">EE（主講）</strong><p>結果我發現搞不定。對啊。這比較難啊。這去找那個啊。不知道你怎麼一直在踩這個。可能上次加安那個也是啊。加安那個。加安那個我真的不該去。我真的覺得。去錯了。完全去錯了。對啊。那時候。你們一看有時候要談。然後是你要去談。我就覺得那會爆掉了。真的是爆掉。可是。他們一直覺得沒問題。他們上次的反應。我看出來的樣子。哇。我們台車很好啊。你怎麼看不出來啊。沒有。我跟。我跟女生。我跟你們看。我跟女生很好。沒錯。但是這女生應該就是會永遠不會加康而夫。</p></section>
+<section class="transcript-row" id="t-005804"><time>01:36:44</time><strong class="speaker">EE（主講）</strong><p>因為他。如果一想到康而夫。他就會想到內心都穩散。然後這些整個不好的。清淡連結都會出現。所以這就是跑掉。這意思就是要爆掉。但是你們的感情。不至於。有一個做法。有一個做法。就是。加安當S。他當N。超小。什麼東西。我聽懂了。沒有欸。那個女生好像也是比較S。一點的。所以我說有一個做法。就是加安當S。</p></section>
+<section class="transcript-row" id="t-005838"><time>01:37:18</time><strong class="speaker">EE（主講）</strong><p>就是加安。加安當S。然後。從這桶上面。操控他。但他沒有加安不行。所以我說。有一個做法。就是加安當S。所以我說。有一個做法。就是加安當S。因為現在是加安在暈。他沒救啊。所以我才會說。先海他嘛。我剛用的詞是說。先海別人嘛。你要讓別人暈船。人家才會來啊。你海了別人。別人。</p></section>
+<section class="transcript-row" id="t-005880"><time>01:38:00</time><strong class="speaker">EE（主講）</strong><p>別人進來了。然後這個時候。維持好關係就好。很多方式啊。你們想聽哪一種方式。很多方式啊。你們想聽哪一種方式。都聽。那聽來是一定是這樣的啊。他要講一些金句啦。這個是底層邏輯啦。我聽有什麼樣的金句。你們真的想聽嗎。你們會不相信感情喔。你是不是對阿。我們已經不相信了。我們本來就不相信感情。那我假設。假設我現在是Edan好了啦。</p></section>
+<section class="transcript-row" id="t-005920"><time>01:38:40</time><strong class="speaker">EE（主講）</strong><p>然後假設家UBO辦完了。對不對。我今天傳訊息給。給你們說。我今天真的很感謝。有你們在。我還一個一個傳啦。你如果傳給Mila。我就傳說。Mila。你今天真的很謝謝你。有你在沒你在。真的差很多耶。如果以後。都有你在就好了。</p></section>
+<section class="transcript-row" id="t-005954"><time>01:39:14</time><strong class="speaker">EE（主講）</strong><p>然後還有那種啊。我繼續講啊。翻一下我的資料口。</p></section>
+<section class="transcript-row" id="t-005963"><time>01:39:23</time><strong class="speaker">EE（主講）</strong><p>那個。其實我可以說實話啦。其實因為我平常。很少跟別人聊天。但我覺得我還蠻喜歡跟你聊天的。因為你都會跟我分享你的事情。所以你的快樂我都有參與到。但我也希望如果你有不開心。也可以跟我說。我可以一起跟你分擔啊。我可以反而。這個小腿很甜很難耶。所以他。比較不太會想不懂話。好再來一個。他那個依依要懂三摩。那要懂做人。他還要懂什麼害別人。他媽的。我壓力也是很大。你知道嗎。今天有人會。今天有人會。今天有人在。在。</p></section>
+<section class="transcript-row" id="t-006005"><time>01:40:05</time><strong class="speaker">EE（主講）</strong><p>叫我開什麼。開什麼。實體。實體會。老師。我才是這樣的啊。但每個隊伍都是S。沒有那種啊。看看。如果我哪天不小心惹你生氣的。我要怎麼做你才能原諒我的。這句話會暈嗎。會嗎。會嗎。會暈嗎。這什麼好暈的。沒有這什麼好暈的。沒有這什麼好暈的。沒有這是。沒有這如果。你是一個異性。</p></section>
+<section class="transcript-row" id="t-006047"><time>01:40:47</time><strong class="speaker">EE（主講）</strong><p>然後你聽到這句話。你會覺得就是。可能你們常聽到這句話。覺得還好。但如果你男生聽到這句話。聽到女生講這句話。就會覺得很。就是。那種。哇。他很care這樣子。他看有這種關係。看我這個人。你剛剛可以做自己。因為男生大部分情況下都是。都是。呃。怎麼說。要反過來做的啦。要對女生這樣做啦。不是嗎。可是我覺得。對女生這樣做。好像還。我不知道有沒有效欸。我是說你。我是說你。你的意思應該是要表達說。通常男生的角色。都是要去想怎麼紅女生嘛。</p></section>
+<section class="transcript-row" id="t-006087"><time>01:41:27</time><strong class="speaker">EE（主講）</strong><p>對啊。對啊。然後如果今天有一個女生。我會覺得。對啊。就立場反過來啊。對啊。就像我。我被當那小男孩。我很開心啊。我出來想到。剛剛你。你那兩個。吉娃娃跟。你怎麼把她彈唱呢。吉娃娃。可能有。不遇到吧。你就把我待會兒講的句。你把媽的孤子過去。然後去跟吉娃娃。沒有。可能要馬上跟他。去你給那兩個。那兩個。馬上喊他。不行。一個是龍種的那個。精神可惟。沒有。那一個。</p></section>
+<section class="transcript-row" id="t-006129"><time>01:42:09</time><strong class="speaker">EE（主講）</strong><p>那一個。那一個。你怎麼要喊人家啊。沒有人家。沒有人家。要喊人家。要喊人家。我跟妳講。我跟妳講。妳就說海桃。讓他夾一口。對不對。然後妳帶他來找我。放我海桃。我把他變七口。哇。哇。好彈喔。我是覺得。良心過不去。為什麼良心過不去。妳看不起他嗎。妳都知道這個東西。對家裡好。家人好了。妳是看不起他嗎。還是妳覺得好像在騙他錢。</p></section>
+<section class="transcript-row" id="t-006171"><time>01:42:51</time><strong class="speaker">EE（主講）</strong><p>就是。會覺得就是。就是人家沒搞清楚狀況。把人家拐進來。那種感覺。我帶著他狀況。沒有要拐他。沒有要拐他。妳不先讓他行動。沒事阿。我們計是。對嗎。那我要問一個。我剛剛。我剛剛。我剛剛在那個。想要分手煉窩的時候。我遇到一個問題。就是我跟我朋友講說。就是我投資了神經公司啊。就是最近有分配了一些年齡。所以。我今天想要把生意。用看看。然後妳怎麼說反正。因為我還說幾件。我說。我只要妳做了這個。</p></section>
+<section class="transcript-row" id="t-006213"><time>01:43:33</time><strong class="speaker">EE（主講）</strong><p>都沒有死去。看我。對啊。妳這劇本是誰給的啊。Erico。那妳就是找鬼拿藥單啊。那我現在找誰來幫我寫嗎。不是啦。我的意思是說。每個人的樣本數本來就不一樣。我跟妳們想都很好笑的。我那個時候自己去彈。都彈3737這樣子。然後那時候我問了Edan怎麼彈見之後。問完之後我就開始崩盤了。Edan賭你。他賭你。他賭你。那個時候狀況是。我跟Edan都信任。Edan一個都沒談過。他只有談過我這個人。</p></section>
+<section class="transcript-row" id="t-006253"><time>01:44:13</time><strong class="speaker">EE（主講）</strong><p>我已經談了十幾件了。然後我跑去問Edan怎麼彈見。那我不是找鬼拿藥單。然後我後來談了五件全部都失敗。我跑去問郁宏。郁宏跟我講。我問誰。我說我問Edan。他說妳怎麼會問Edan。他只有談過妳而已。然後玉宏那時候已經談見超過五百件了。我問完玉宏之後。我後來七件都全部成交。而且都吸口。哦。那你怎麼做。基本上。起手是我們不會這個樣做。我會用更自然的方式。例如我給你們。</p></section>
+<section class="transcript-row" id="t-006295"><time>01:44:55</time><strong class="speaker">EE（主講）</strong><p>你們不在吃飯嗎。我會很自然的在我外套裡。外套裡 我跟他聊天吃飯吃到一半的時候。我會從我的外套裡拿出靈光影出來喝。他喝的很慢 像個明星這樣喝給大家看。一定會有人問你在喝什麼 一定會有。靜靜靜靜靜靜靜啊。為什麼沒有人問我啊。因為我們都是虎斑 我們都知道啊。人家怎麼看我朋友預計你會做 而且沒有人問我啊。完全沒有人問我啊。可是我很少聽到這朋友的聚會啊 因為我討厭社交 真少。</p></section>
+<section class="transcript-row" id="t-006335"><time>01:45:35</time><strong class="speaker">EE（主講）</strong><p>因為可能是社交。當然有 我剛剛問。我剛剛問。有什麼公司 因為我們現在要就是想說送宴。送宴我們 那我們就是可能。譬如說怎麼拍個頭就是。可能就是跟朋友出來都是吃飯之類的。然後只要把這個交給他。對啊 那把他約出來。那你這禮拜六有空嗎。沒有。等一下是他一位。哦。哦 假假的你有好不好。米蘭你這禮拜有空嗎。</p></section>
+<section class="transcript-row" id="t-006376"><time>01:46:16</time><strong class="speaker">EE（主講）</strong><p>幹嘛啦。哦 我想說。我們很久沒有一起吃個飯了。然後我們。可以約個吃飯啊。哦 順便拿東西給你。哦 沒關係。這個有兩種做法。如果對方問什麼東西的時候。代表他對你信任度沒那麼高。哦 如果我剛剛說米蘭啊。我們很久沒吃飯嘛。然後約那個中山。中山站那個什麼什麼什麼餐廳啊。什麼糖尋的那一些。然後順便拿到東西給你。他這時候如果說好。代表這個人信任度很高。</p></section>
+<section class="transcript-row" id="t-006415"><time>01:46:55</time><strong class="speaker">EE（主講）</strong><p>他這個時候如果說什麼東西。哦 我就是他講說。很重要的東西啊。就是我。我有準備一個禮物要給你。哦。他如果到這個地方他說好。那我們約哪裡。過什麼時間的時候。代表OK。他如果又追問說你是什麼東西。這就直接放生了。所以他有三層。第一個就什麼都沒問就OK。這就是A級人脈。B級就是問你。所以是什麼東西。C級就是你都跟他講一個重要的東西了。有一個禮物要給他。</p></section>
+<section class="transcript-row" id="t-006453"><time>01:47:33</time><strong class="speaker">EE（主講）</strong><p>他還在問是什麼東西。這個就直接。想你一位。可是我現在很麻煩的是。說我根本就送不完。就是。因為那小節有到7月16。然後我每一天就像牌上了一個。那好像也送不完。那你搭破搭力換個做法啊。一次把全部人約在一起。我會傾向送一個人送很多。送到他的手軟。對我會這樣做。我會一個人送很多。</p></section>
+<section class="transcript-row" id="t-006494"><time>01:48:14</time><strong class="speaker">EE（主講）</strong><p>然後我會用這時候去製造我的人。你打算怎麼講。我聽聽看。假如現在我是給你送人的朋友。然後我現在見面的。你送了我五、六盒。你會怎麼說。可以說你不要喝喝看。你不要喝這個。這個效果超好。喝的就很好。而且我這兩個人很用心的喝茶。我會幫忙。因為沒有瘦。但是我喝這個瘦了兩款式。但還沒人。哦。你會這樣講。你們、你們。你們可以試著做一件事情。你們跟別人講話。</p></section>
+<section class="transcript-row" id="t-006536"><time>01:48:56</time><strong class="speaker">EE（主講）</strong><p>該試著。做我、我做我那件事情。讓別人把身份代入。好難哦。我可能會傾向這樣講啦。例如我現在。琴琴。你、你。你是女生嘛。然後我是你的男性。朋友。我會用一種高姿態在跟你聊天。就是跟你吃飯的時候。我會說。琴琴。跟你說。今天。想吃什麼。我。我點。我來負責。你這樣一開始就覺得很開心。那你會。很讓我。為什麼我今天能量這麼高嗎。哦沒有啦。就是因為我最近有賺一些錢。所以想說我要照顧我的好朋友。</p></section>
+<section class="transcript-row" id="t-006577"><time>01:49:37</time><strong class="speaker">EE（主講）</strong><p>我的閨蜜請請。來來來來。這五盒燕窩你先拿去喝。我當了。不用錢。因為我最近有賺錢。不讓我來照顧你。你會開始去想。看說他最近做什麼。賺錢。又請吃飯又送燕窩。現在在做什麼。這時候你通常一般會問啦。你問我說。你有賺錢這麼好。你知不知道你在做什麼。那這時候你會怎麼講。你是我的嗎。你真的會想知道嗎。</p></section>
+<section class="transcript-row" id="t-006619"><time>01:50:19</time><strong class="speaker">EE（主講）</strong><p>呵呵呵呵呵。因為端端學過了啦。呃。我為什麼要。對你吧。我會先這樣問。欸琴琴。你為什麼會想知道。我先了解他。你的態度。我現在就來對電一下。我直接示範給你看。看一下。琴琴你可以。琴琴你可以錄嗎。就是。我。要先去。先。撤睡覺。抱歉。抱歉。明天還要上班。呃。琴琴。</p></section>
+  </main>
+  <div class="reader-tools" aria-label="閱讀輔助">
+    <div class="current-marker" id="current-marker" aria-live="polite">
+      <strong>目前段落</strong>
+      <span>00:02:54｜先別急著賣：從一張名片拆受眾在腦補什麼</span>
+    </div>
+    <a class="back-to-toc" href="#transcript-toc">回逐字稿目錄</a>
+  </div>
+  <script>
+    (() => {
+      const rows = Array.from(document.querySelectorAll('.transcript-row'));
+      const tocLinks = Array.from(document.querySelectorAll('.toc-grid a'));
+      const markerText = document.querySelector('#current-marker span');
+      const chapters = tocLinks
+        .map((link) => {
+          const target = document.querySelector(link.getAttribute('href'));
+          return target ? { link, target, title: link.textContent.trim() } : null;
+        })
+        .filter(Boolean);
+
+      function chapterFor(row) {
+        let current = chapters[0];
+        for (const chapter of chapters) {
+          if (chapter.target.offsetTop <= row.offsetTop + 2) current = chapter;
+        }
+        return current;
+      }
+
+      function setCurrent(row) {
+        if (!row) return;
+        rows.forEach((item) => item.classList.toggle('is-current', item === row));
+        const chapter = chapterFor(row);
+        tocLinks.forEach((link) => link.classList.toggle('is-active', chapter && link === chapter.link));
+        const time = row.querySelector('time')?.textContent.trim() || '';
+        const speaker = row.querySelector('.speaker')?.textContent.trim() || '';
+        markerText.textContent = `${time}｜${speaker}｜${chapter ? chapter.title.replace(/^[^｜]+｜/, '') : '逐字稿'}`;
+      }
+
+      const observer = new IntersectionObserver((entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]) setCurrent(visible[0].target);
+      }, { rootMargin: '-18% 0px -70% 0px', threshold: [0, 0.2, 0.6] });
+
+      rows.forEach((row) => observer.observe(row));
+      window.addEventListener('hashchange', () => setCurrent(document.querySelector(location.hash)));
+      setCurrent(document.querySelector(location.hash) || rows[0]);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1480" viewBox="0 0 1280 1480" role="img" aria-labelledby="title desc">
+  <title id="title">Carol 名片重點重繪圖</title>
+  <desc id="desc">根據使用者提供的 Carol 名片截圖重繪，並以框線標出單親媽媽、孵化網紅、女性數位遊牧與故事敘事等訊號。</desc>
+  <rect width="1280" height="1480" fill="#f4efe7"/>
+  <rect x="60" y="70" width="1160" height="1340" rx="86" fill="#fffdf8" stroke="#617889" stroke-width="5"/>
+  <text x="140" y="120" font-size="34" fill="#546b79" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">Carol 名片重點重繪</text>
+  <text x="130" y="320" font-size="82" font-weight="700" fill="#48697d" font-family="Georgia, 'Noto Serif TC', serif">Hello 我是 Carol！</text>
+  <circle cx="360" cy="650" r="138" fill="#dcd6cd"/>
+  <circle cx="360" cy="618" r="56" fill="#f0e8de"/>
+  <path d="M250 742c32-80 188-80 220 0" fill="#b88f72"/>
+  <text x="620" y="530" font-size="40" fill="#526f82" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">• 6歲女兒的單親媽媽</text>
+  <text x="620" y="600" font-size="40" fill="#526f82" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">• 線上孵化過千網紅</text>
+  <text x="620" y="670" font-size="40" fill="#526f82" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">• 線上行銷教學</text>
+  <text x="620" y="740" font-size="40" fill="#526f82" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">  協助數百位女性實現</text>
+  <text x="620" y="800" font-size="40" fill="#526f82" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">  數位遊牧生活</text>
+  <text x="620" y="880" font-size="40" fill="#526f82" font-family="'Noto Sans TC', 'PingFang TC', sans-serif">• 多項創業經驗</text>
+  <text x="132" y="1050" font-size="58" font-weight="700" fill="#4f6d81" font-family="'Noto Serif TC', serif">「在這裡我說故事，也分享成功的秘訣」</text>
+  <line x1="148" y1="1090" x2="1050" y2="1090" stroke="#77848d" stroke-width="2"/>
+
+  <rect x="585" y="476" width="418" height="76" rx="18" fill="none" stroke="#d55c47" stroke-width="6"/>
+  <path d="M1004 512 L1118 458" stroke="#d55c47" stroke-width="4" fill="none"/>
+  <rect x="1114" y="406" width="116" height="84" rx="18" fill="#d55c47"/>
+  <text x="1172" y="442" text-anchor="middle" font-size="24" font-weight="700" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">身份鉤子</text>
+  <text x="1172" y="472" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">先讓人代入</text>
+
+  <rect x="585" y="566" width="402" height="76" rx="18" fill="none" stroke="#e59e34" stroke-width="6"/>
+  <path d="M988 604 L1126 588" stroke="#e59e34" stroke-width="4" fill="none"/>
+  <rect x="1082" y="536" width="146" height="86" rx="18" fill="#e59e34"/>
+  <text x="1155" y="572" text-anchor="middle" font-size="24" font-weight="700" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">社會證明</text>
+  <text x="1155" y="602" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">數字先壓住懷疑</text>
+
+  <rect x="606" y="712" width="430" height="112" rx="18" fill="none" stroke="#1d6f72" stroke-width="6"/>
+  <path d="M1038 766 L1166 780" stroke="#1d6f72" stroke-width="4" fill="none"/>
+  <rect x="1010" y="780" width="218" height="94" rx="18" fill="#1d6f72"/>
+  <text x="1119" y="818" text-anchor="middle" font-size="24" font-weight="700" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">受眾投射</text>
+  <text x="1119" y="848" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">不是泛女性，而是想</text>
+  <text x="1119" y="872" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">活得更自由的女性</text>
+
+  <rect x="120" y="985" width="964" height="122" rx="20" fill="none" stroke="#8e5ea2" stroke-width="6"/>
+  <path d="M486 1108 L374 1208" stroke="#8e5ea2" stroke-width="4" fill="none"/>
+  <rect x="166" y="1198" width="356" height="106" rx="18" fill="#8e5ea2"/>
+  <text x="344" y="1242" text-anchor="middle" font-size="24" font-weight="700" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">敘事定位</text>
+  <text x="344" y="1272" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">不是先賣方法，而是先賣</text>
+  <text x="344" y="1296" text-anchor="middle" font-size="19" fill="#fffdf8" font-family="'Noto Sans TC', sans-serif">「我懂你，也走過來了」</text>
+  <text x="96" y="1382" font-size="24" fill="#7f786f" font-family="'Noto Sans TC', sans-serif">依使用者提供截圖重繪，非原始 IG 畫面。</text>
+</svg>
